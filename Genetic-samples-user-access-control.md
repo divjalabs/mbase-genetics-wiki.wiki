@@ -6,9 +6,7 @@ User has access permissions for the data:
 
 The data can be shared. User can share his own data and data of the organisations where he is administrator.
 - show my private data
-- show my data shared by me
-- show data of my organisations
-- show data shared with me
-- show data shared with my organisations
+- show my data shared with others
+- data of others shared with me or my organisations
 
  
