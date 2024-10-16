@@ -8,5 +8,12 @@
 - excel file is to have at least two pages, where 1st page is allele_seq and 2nd page are samples' genotypes
 
 After the import allele sequence reference table is imported and filtered for the missing data two conditions are validated:
-- the same sequence on the same marker is to have the same name
-- different sequence on the same marker is not to have the same name
+1. the same sequence on the same marker is to have the same name
+2. different sequence on the same marker is not to have the same name
+
+| allele | marker | sequence | condition test fail
+|----|-------|--------------------------------------------------------|
+|$`\textcolor{red}{\textsf{{5}}}`$|$`\textcolor{red}{\textsf{{LUP2}}}`$|$`\textcolor{red}{\textsf{{AAGAA}}}`$|
+|$`\textcolor{magenta}{\textsf{\textbf{5\_2}}}`$|$`\textcolor{magenta}{\textsf{\textbf{LUP2}}}`$|$`\textcolor{magenta}{\textsf{\textbf{AAGAA}}}`$|
+|$`\textcolor{blue}{\textsf{{5\_2}}}`$|$`\textcolor{blue}{\textsf{{LUP2}}}`$|$`\textcolor{blue}{\textsf{{GAAGA}}}`$|
+| **5_2** | **Cl274** | aagaa |
