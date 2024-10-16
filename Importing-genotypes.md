@@ -3,4 +3,10 @@
    - marker
    - sequence 
 
+> If any of the upper field values is missing in the row, then the row is discarded from the import. All the discarded rows are listed in the import report.
+
 - excel file is to have at least two pages, where 1st page is allele_seq and 2nd page are samples' genotypes
+
+After the import allele sequence reference table is imported and filtered for the missing data two conditions are validated:
+- the same sequence on the same marker is to have the same name
+- different sequence on the same marker is not to have the same name
