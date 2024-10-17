@@ -18,3 +18,29 @@ After the import allele sequence reference table is imported and filtered for th
 According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
 
 For every imported sequence-marker pair, the originally imported names can be downloaded.
+
+## Samples' genotypes table
+- in the first column of this table sample codes are expected. 
+- the first row must containt marker names. The first field (A1:1) is ignored as it is the header of sample codes column.
+
+There are two options regarding sample codes when importing the data:
+
+- sample codes follow the coding system in the database
+- sample codes use a custom coding system
+
+### Sample codes follow the coding system in the database
+
+- if a sample with the same code exists in the database but lacks genotype information, the genotype from the uploaded sample will be added to it.
+- if a sample with the same code exists in the database and already has genotype information, the genotype from the uploaded sample will not be imported.
+- if a sample with the specific code does not exist in the database, it will be added along with the genotype information from the uploaded sample.
+
+---
+
+**The coding system for the database requires:**
+- Exactly 6 characters.
+- Characters must be selected from: `012345678ACEFHJKLMPTUX`
+- The first character cannot be a digit.
+
+### Sample codes use a custom coding system
+
+All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.
