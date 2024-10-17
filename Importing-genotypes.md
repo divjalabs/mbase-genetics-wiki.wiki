@@ -17,6 +17,8 @@ After the import allele sequence reference table is imported and filtered for th
 
 According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
 
+Only uniquely identifiable combinations will be imported.
+
 For every imported sequence-marker pair, the originally imported names can be downloaded.
 
 ## Samples' genotypes table
