@@ -15,4 +15,6 @@ After the import allele sequence reference table is imported and filtered for th
 
 ![image](uploads/80c6cc1c1579fbe3e6de42cf4493ca0f/image.png)
 
-According to the user's preference (selection in the import dialog) the offending rows are either imported according to the database naming schema or discarded from the import.
+According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
+
+For every imported sequence-marker pair, the originally imported names can be downloaded.
