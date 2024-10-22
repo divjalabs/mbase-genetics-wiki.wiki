@@ -1,4 +1,27 @@
-Genotypes are imported from the Excel file which is to have at least two pages. First page is reference table where all of the alleles in the genotypes (2nd) page are referenced.
+Genotypes are imported from the Excel file which is to have at least two pages. The first page is reference table where all of the alleles in the genotypes (the 2nd page) are referenced.
+
+## Data validation
+1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
+
+2. The genotype page is validated with the filtered reference table data (rows with missing allele name, marker or sequence field removed) against the following criteria:
+   - empty sample code
+   - sample code in wrong format
+   - missing allele pair
+   - unreferenced allele name
+   - multiplicated sample row
+
+> All the rows in the allele reference table data which are not referenced from the genotypes table are discarded.
+
+3. The referenced alleles from the allele reference table are checked for the:
+ - repeated sequence with different allele name
+ - repeated allele name with different sequence
+
+---
+
+If all the conditions from the step 2 and 3 are satisfied then:
+- the duplicates are removed from the referenced alleles in the allele reference table
+- the genotypes are imported into the database following the database allele naming schema
+- the user is presented with the "Import successful" page and possibility to download the mapping between the imported allele names and the allele names defined by the database. Additionally, the import report consists of number of newly added samples with genotype and number of existing samples where the genotype was added. 
 
 ## Allele reference table
 - 1st line is assumed to be header and is ignored in the import, the columns are to be in the following order:
