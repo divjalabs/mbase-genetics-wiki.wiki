@@ -1,4 +1,7 @@
-Genotypes are imported from the Excel file which is to have at least two pages. The first page is reference table where all of the alleles in the genotypes (the 2nd page) are referenced.
+---
+title: Importing genotypes - input file format and data validation
+---
+Genotypes are imported from the Excel XLSX file which is to have at least two pages. The first page is reference table where all of the alleles in the genotypes (the 2nd page) are referenced.
 
 ## Data validation
 1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
