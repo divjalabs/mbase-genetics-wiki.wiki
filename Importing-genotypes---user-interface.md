@@ -1,6 +1,7 @@
 ---
 title: Importing genotypes  - user interface
 ---
+
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -53,7 +54,11 @@ The user is also presented with two buttons in the dialog footer:
 - download of the allele mapping table
 - download the imported genotypes
 
-First option downloads two column CSV file table which holds the mapping between the database given allele names and the names the user provided in the input file.
+First option downloads XLSX file containing sheet with four columns which holds the mapping between the database given allele names and the names the user provided in the input file:
+- imported name
+- database name
+- marker
+- sequence
 
 The 2nd option exports XLSX file with the genotypes which were uploaded in the respective batch import.
 
