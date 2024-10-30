@@ -3,6 +3,7 @@ title: Importing genotypes  - user interface
 ---
 
 
+
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -45,6 +46,7 @@ After the import the user is provided with the import report comprising:
    - denied access to the sample - if the sample is not owned by or shared with the user / user group importing the data
    - existing genotype - if the genotype for the specific sample is already present (applicable only if the user has chosen the import according to the database sample naming schema)
    - missing allele pair - if there is only one allele pair present for the specific marker
+   - empty markers - if there is no valid allele pair for any of the markers
    - unreferenced allele name - if the specific allele is not referenced in the allele sequence referencing page
    - multiplicated sample row - if for the same sample code there exists two or more different genotypes
 
