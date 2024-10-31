@@ -1,9 +1,6 @@
 ---
 title: Importing genotypes  - user interface
 ---
-
-
-
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -31,13 +28,13 @@ With the second option (custom coding system) the database creates samples with 
 After the import the user is provided with the import report comprising:
 
 - statistics of the import:
-   - number of rows in allele seq. page                            
+   - number of rows in allele seq. page
    - number of ALL valid and referenced rows in allele seq. page
    - number of UNIQUE valid and referenced rows in allele seq. page
-   - number of all genotypes in genotypes page                      
-   - number of valid genotypes                                      
-   - number of inserted referenced allele seq.                      
-   - number of inserted genotypes                                   
+   - number of inserted referenced allele seq.
+   - number of all genotypes in genotypes page
+   - number of valid genotypes
+   - number of inserted genotypes
    - number of inserted samples
 
 - list of rejected genotypes samples with the reason for rejection. The reasons for rejection are:
