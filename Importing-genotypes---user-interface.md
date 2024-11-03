@@ -6,6 +6,7 @@ title: Importing genotypes  - user interface
 
 
 
+
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -29,7 +30,7 @@ If you choose the first option (database sample codes), then the sample code of 
 With the second option (custom coding system) the database creates samples with the sample codes according to its internal schema - the provided codes are stored in the 2nd lab code field.
 ## Genotypes data verification
 The genotypes table is verified in the following order:
-- check for empty and/or invalid sample name - rows with invalid sample name are rejected
+- check for empty and/or invalid sample code - rows with invalid sample code are rejected
 - check for duplicate rows, if there is different genotype data for the same sample code then those rows are rejected
 - check for existing genotypes - if any of the genotypes' sample codes already exist in the database and have its genotype attached, then those rows are rejected because currently the system support one genotype per sample only
 - check for access permissions to add the genotype to the specified sample - if you are not allowed to add genotype data with the sample code of the sample already in the database, then the row is rejected
@@ -46,7 +47,7 @@ After the import the user is provided with the import report comprising:
    - (4) number of alleles already in the database
    - (5) number of imported referenced allele seq. (= (3) - (4))
    - (6) number of all genotypes in genotypes page
-   - (7) number of genotypes with empty or invalid sample name
+   - (7) number of genotypes with empty or invalid sample code
    - (8) number of genotypes with different genotype data for the same sample code
    - (9) number of multiplicated rows (including sample code) in the genotypes page
    - (10) number of genotypes with at least one unreferenced allele in the allele seq. reference page
