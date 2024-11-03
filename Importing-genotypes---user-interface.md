@@ -5,6 +5,7 @@ title: Importing genotypes  - user interface
 
 
 
+
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -43,7 +44,7 @@ After the import the user is provided with the import report comprising:
    - (2) number of ALL valid and referenced rows in allele seq. page
    - (3) number of UNIQUE valid and referenced rows in allele seq. page
    - (4) number of alleles already in the database
-   - (5) number of inserted referenced allele seq. (= (3) - (4))
+   - (5) number of imported referenced allele seq. (= (3) - (4))
    - (6) number of all genotypes in genotypes page
    - (7) number of genotypes with empty or invalid sample name
    - (8) number of genotypes with different genotype data for the same sample code
@@ -53,9 +54,9 @@ After the import the user is provided with the import report comprising:
    - (12) number of valid genotypes (= (6) - (7) - (8) - (9) + one row for each multiplicated record in (9) - (10) - (11))
    - (13) number of samples in the database with the sample code corresponding to the imported sample code and already heaving genotype data
    - (14) number of samples in the database with the sample code corresponding to the imported sample code where the user does not have permission to add the data
-   - (15) number of inserted genotypes (= (12) - (13) - (14)) 
+   - (15) number of imported genotypes (= (12) - (13) - (14)) 
    - (16) number of corresponding samples without the genotype data found in the database where the genotype data was added with this import
-   - (17) number of inserted samples (= (15) - (16))
+   - (17) number of newly created samples (= (15) - (16))
 
 - list of rejected genotypes samples with the reason for rejection. The reasons for rejection are:
    - empty sample code
