@@ -7,6 +7,7 @@ title: Importing genotypes  - user interface
 
 
 
+
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
@@ -93,7 +94,10 @@ The 2nd option exports XLSX file with the genotypes which were uploaded in the r
 The header of the report dialog can have one of the following three values:
 - success (when the number of all the input genotype rows equals to the number of imported genotypes)
 - warning (when the number of all the input genotype rows differs to the number of imported genotypes)
-- error (when the database outputs error message)
+- error: 
+   - when the database outputs error message
+   - when the number of genotypes for import (after validation) found in the uploaded XLSX file is 0
+   - when the number of imported genotypes is 0. This could happen due to all the corresponding samples in the database having genotype data already present or to insufficient access permissions to upload the genotypes on the corresponding samples.
 
 ![image](uploads/cef92a91ba3d62d0758c158c76c736cc/image.png){width=674 height=318}
 
