@@ -2,6 +2,7 @@
 title: Importing genotypes - input file format and data validation
 ---
 
+
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/316f7942b6e1d9199dd380c1331bcbd4/basicrationale.drawio.svg)
 
@@ -14,6 +15,8 @@ Genotypes are imported from the **Excel** `.xlsx` file which is to have at least
 
 **IMPORTANT NOTE:**
 All of the alleles present in the (2) genotype table have to be referenced in the (1) reference table of alleles. 
+
+[example dataset - 5 samples](uploads/40ad96341eb849cfe890953710470bb2/small_example.xlsx)
 
 ### Reference table of alleles
 
@@ -118,4 +121,4 @@ There are two options regarding sample codes when importing the data:
 
 ### Sample codes use a custom coding system
 
-All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.
+All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.[small_example.xlsx]
