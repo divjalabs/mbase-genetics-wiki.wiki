@@ -2,13 +2,42 @@
 title: Importing genotypes - input file format and data validation
 ---
 
+## Import data structure
 
-Genotypes are imported from the Excel XLSX file which is to have at least **two pages**:
+Genotypes are imported from the **Excel** `.xlsx` file which is to have at least **two pages**:
   1. reference table of `alleles` 
   2. table of `genotypes`
 
-**All** of the alleles present in the genotype table (2) have to be referenced in the reference table of alleles (1). 
+**IMPORTANT NOTE:**
+All of the alleles present in the (2) genotype table have to be referenced in the (1) reference table of alleles. 
 
+### Reference table of alleles
+
+The table has to have at least 3 columns:
+ - Allele: name of given allele
+ - Marker: name of marker
+ - Sequence: sequence of nucleotides present at this allele
+
+| Allele   | Marker | Sequence                                                                              |
+|:----:|:------:|------------------------------------------------------------------------------------------|
+| 44   | Cl147  | ttcaatagatagatagatagatagatagatagatagatagatag                                             |
+| 68   | Cl147  | ttcaatagatagaaatgatagatgatagatagatagatagatagatagatagatagatagatagatag                     |
+| 55   | Cl233  | aaaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagt                                   |
+| 59   | Cl233  | aaaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagaaagt                               |
+| 57   | Cl264  | atagatagatagatagatagatagatagatagatagatagatgatagcatttattat                                 |
+| 61   | Cl264  | atagatagatagatagatagatagatagatagatagatagatagatgatagcatttattat                             |
+| 61_2 | Cl264  | gcagatagatagatagatagatagatagatagatagatagatagatgatagcatttattat                             |
+
+### Table of genotypes
+Given as animal ID x marker matrix.
+
+| Sample | Cl147  | Cl233  | Cl264   | Cl274  | ... | Lup23 | ZFX | ZFY |
+|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
+| P2YTII |        |        |         | 57 57  | ... |       | 83 83   | 69 69   |
+| WTZMBY | 44 73  | 59 71  | 57 61   | 61 61  | ... | 55 55 | 83 83   | 69 83   |
+| OWXVEN | 44 69  | 55 67  | 61 61   | 57 57  | ... | 55 59 | 83 83   | 83 83   |
+| MPTOXZ | 68 68  | 55 59  | 61_2 69 | 61 61  | ... | 55 55 | 83 83   | 69 83   |
+| AEGBXJ | 68 68  | 55 59  | 61_2 69 | 57 61  | ... | 55 59 | 83 83   | 83 83   |
 
 ## Data validation
 1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
