@@ -2,6 +2,7 @@
 title: Importing genotypes - input file format and data validation
 ---
 
+
 ## Import data structure
 
 Genotypes are imported from the **Excel** `.xlsx` file which is to have at least **two pages**:
@@ -75,7 +76,14 @@ After the import allele sequence reference table is imported and filtered for th
 1. the same sequence on the same marker is to have the same name
 2. different sequence on the same marker is not to have the same name
 
-![image](uploads/80c6cc1c1579fbe3e6de42cf4493ca0f/image.png)
+[image](uploads/80c6cc1c1579fbe3e6de42cf4493ca0f/image.png)
+
+|allele|marker|sequence|does not conform <br> to condition 1|does not conform <br> to condition 1|
+|:----:|:----:|:----:|:----:|:----:|
+|5|LUP2|AAGAA|**X**||
+|5_2|LUP2|AAGAA|**X**|**X**|
+|5_2|LUP2|GAAGA||**X**|
+|5|Cl274|AAGAA|||
 
 According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
 
