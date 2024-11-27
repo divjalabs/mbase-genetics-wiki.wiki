@@ -1,6 +1,8 @@
 ---
 title: Importing genotypes - input file format and data validation
 ---
+## Basic rationale
+![basicrationale.drawio.svg](uploads/69bfd7a9ef1182b8ff58978b60c43621/basicrationale.drawio.svg)
 
 
 ## Import data structure
