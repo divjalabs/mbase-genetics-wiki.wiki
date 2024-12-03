@@ -10,11 +10,11 @@ Naming of the samples must follow the following rules:
 - Exactly 6 characters.
 - Characters must be selected from: `012345678ACEFHJKLMPTUX`.
 - The first character cannot be a digit.
-- sample codes on the database level must be unique.
+- Sample codes on the database level must be unique.
 
 ## Individuals
 The names of individuals on the database level should be unique.  
-Database maintainers propose an naming convention that the individual is named by the sample code of the best sample with the best genotype at the time when a particular individual was firs detected.
+Database maintainers propose an naming convention that the individual is named by the sample code of the sample with the best genotype at the time when a particular individual was firs detected.
 
 ## Markers
 The same markers must have identical names in all the import data tables!
@@ -34,6 +34,11 @@ However the database stores the alleles by predefined rules:
  - The variant number is assigned based on the time of import of that allele (the first allele gets named just by its length, if there is a second allele of the same length present it receives the variant number `_1`, the third allele variant with the same length receives the variant number `_2` and so on.)
 
 
+|Allele|Marker|Sequence|
+|:----:|:----:|:----:|
+|9     |Marker1|accaccacc|
+|9_1   |Marker1|acc**acg**acc|
+|9     |**Marker2**|accaccacc|
 ## Genotypes
 When importing the data (Table of genotypes) the genotype names must consist of the allele names listed in the Reference table of alleles. The genotype of an individual on a particular marker is represented by allele names separated by whitespace character.ž
 
