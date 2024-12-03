@@ -1,3 +1,13 @@
+The database allow for multiple different levels of sample data "visibility" to other users. This can be achieved trough combining access control to the sample based on two criteria:
+ 1. access control for individual users
+ 2. access control for groups of users (organizations)
+
+Access to data is granted to each sample. There is a spectrum of options for sharing the data the to extermes being: Data is available only to the users who uploaded the sample <-> Data is avalible to all users of the mbase portal.
+
+
+![user_organization.svg.drawio.svg](uploads/9a24a6b6650d79143e336ebeafd823c7/user_organization.svg.drawio.svg)
+
+
 User has access permissions for the data:
 
 1. uploaded by user
