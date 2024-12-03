@@ -3,6 +3,7 @@ title: Importing genotypes - input file format and data validation
 ---
 
 
+
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/316f7942b6e1d9199dd380c1331bcbd4/basicrationale.drawio.svg)
 
@@ -13,14 +14,14 @@ Genotypes are imported from the **Excel** `.xlsx` file which is to have at least
   1. reference table of `alleles` 
   2. table of `genotypes`
 
-**IMPORTANT NOTE:**
+> **IMPORTANT NOTE:**
 All of the alleles present in the (2) genotype table have to be referenced in the (1) reference table of alleles. 
 
 [example dataset - 5 samples](uploads/40ad96341eb849cfe890953710470bb2/small_example.xlsx)
 
 ### Reference table of alleles
 
-The table has to have at least 3 columns:
+The table has to have at least 3 columns, and the columns **must follow the order** listed below:
  - Allele: name of given allele
  - Marker: name of marker
  - Sequence: sequence of nucleotides present at this allele
@@ -56,7 +57,7 @@ Given as animal ID x marker matrix.
    - unreferenced allele name
    - multiplicated sample row
 
-> All the rows in the allele reference table data which are not referenced from the genotypes table are discarded.
+> **IMPORTANT NOTE**: All the rows in the allele reference table data which are not referenced from the genotypes table are discarded.
 
 3. The referenced alleles from the allele reference table are checked for the:
  - repeated sequence with different allele name
@@ -75,7 +76,7 @@ If all the conditions from the step 2 and 3 are satisfied then:
    - marker
    - nucleotid sequence 
 
-> If any of the upper field values is missing in the row, then the row is discarded from the import. All the discarded rows are listed in the import report.
+> **IMPORTANT NOTE:** If any of the upper field values is missing in the row, then the row is discarded from the import. All the discarded rows are listed in the import report.
 
 After the import allele sequence reference table is imported and filtered for the missing field values and duplicated rows two conditions are validated:
 
