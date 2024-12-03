@@ -4,6 +4,7 @@ title: Importing genotypes - input file format and data validation
 
 
 
+
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/316f7942b6e1d9199dd380c1331bcbd4/basicrationale.drawio.svg)
 
@@ -21,10 +22,21 @@ All of the alleles present in the (2) genotype table have to be referenced in th
 
 ### Reference table of alleles
 
-The table has to have at least 3 columns, and the columns **must follow the order** listed below:
+**TABLE COLUMNS**
+
+The table has to have at least 3 columns:
  - Allele: name of given allele
  - Marker: name of marker
  - Sequence: sequence of nucleotides present at this allele
+
+**TABLE FORMATTING**
+
+ - The **mandatory columns** must always be ordered in this sequence: (1)*Allele*, (2)*Marker* and (3)*Sequence*. 
+ - The **first row** must hold column names. 
+ - **Column names** are adaptable, with no strict adherence to predefined naming conventions
+ - For rules about the table content see [Terminology and Naming Rules](Terminology-and-Naming-Rules) chapter.
+
+**EXAMPLE**
 
 | Allele   | Marker | Sequence                                                                              |
 |:----:|:------:|------------------------------------------------------------------------------------------|
@@ -37,7 +49,26 @@ The table has to have at least 3 columns, and the columns **must follow the orde
 | 61_2 | Cl264  | gcagatagatagatagatagatagatagatagatagatagatagatgatagcatttattat                             |
 
 ### Table of genotypes
+
 Given as animal ID x marker matrix.
+|            | *marker 1 (m<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)* | ... | *marker n (m<sub>n</sub>)* |
+|------------:|:--------------------------:|:--------------------------:|:---:|:--------------------------:|
+| *sample 1 (s<sub>1</sub>)* | genotype <br> m<sub>1</sub>s<sub>1</sub> | genotype <br> m<sub>2</sub>s<sub>1</sub> | ... | genotype <br> m<sub>n</sub>s<sub>1</sub> |
+| *sample 2 (s<sub>2</sub>)* | genotype <br> m<sub>1</sub>s<sub>2</sub> | genotype <br> m<sub>2</sub>s<sub>2</sub> | ... | genotype <br> m<sub>n</sub>s<sub>2</sub> |
+| ...                | ...                          | ...                          | ... | ...                          |
+| *sample n (s<sub>n</sub>)* | genotype <br> m<sub>1</sub>s<sub>n</sub> | genotype <br> m<sub>2</sub>s<sub>n</sub> | ... | genotype <br> m<sub>n</sub>s<sub>n</sub> |
+
+
+**TABLE FORMATING**
+
+ - **First column** must give the information about sample code. 
+ - **All subesquent columns** hold the information about the genotype of particular sample on particular marker.
+ - The order of **marker columns** is not important.
+ - **First row** must hold column names, which in this case represent **marker names**.
+ - For rules about the table content see [Terminology and Naming Rules](Terminology-and-Naming-Rules) chapter.
+
+
+**EXAMPLE**
 
 | Sample | Cl147  | Cl233  | Cl264   | Cl274  | ... | Lup23 | ZFX | ZFY |
 |:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
