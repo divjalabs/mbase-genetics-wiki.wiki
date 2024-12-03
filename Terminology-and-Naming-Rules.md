@@ -17,7 +17,14 @@ The names of individuals on the database level should be unique.
 Database maintainers propose an naming convention that the individual is named by the sample code of the best sample with the best genotype at the time when a particular individual was firs detected.
 
 ## Alleles
-When importing the data (in the Reference table of alleles) the naming of alleles 
+When importing the data (in the Reference table of alleles) the naming of alleles can fallow any user defined allele naming scheme since the database performs automatic allele renaming during the import of data.
+
+However the database stores the alleles by predefined rules:
+ - Names of alleles are based on the length and sequence variation.
+ - Names of alleles must be unique on per-marker basis.
+ - Name of the allele is the length of the sequence
+ - Variants of alleles with the same length but different nucleotide sequence are distinguished by `_` followed by the variant number. (eg. on the same marker there are three alleles with the length of the sequence equal to 54, in the database they are distinguished as `54`, `54_1`, `54_2`)
+ - The variant number is assigned based on the time of import of that allele (the first allele gets named just by its length, if there is a second allele of the same length present it recives the variant number `_1` ...)
 
 ## Markers
 
