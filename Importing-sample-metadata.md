@@ -61,4 +61,18 @@ This will open a new window that enables single sample entry attribute by attrib
 
 ## Batch import
 
-Batch import enables users to upload multiple samples whit its metadata at once. To import the samples metadata this way the user must prepare a **MS Excel** `.xlsx` file. Where all the samples and their metadata are listed on one sheet. Column names and the order of columns are not important since the Batch import functionality enables variable mapping.
+Batch import enables users to upload multiple samples with their metadata at once. To import the sample metadata this way, the user must prepare a **MS Excel** `.xlsx` file, where all the samples and their metadata are listed on one sheet. Column names and the order of columns are not important, as the Batch import functionality allows for variable mapping.
+
+To import samples, select **Batch import** in the main window of the genetic samples browser. Then, from the dropdown menu that appears, choose **Samples from XLSX**.
+
+![image](uploads/b304a4be5f1859400d35f8bd81a5a17a/image.png)
+
+ A new window will appear, allowing you to upload the `.xlsx` file containing the sample metadata.
+
+![Screenshot_from_2024-12-06_11-54-08](uploads/5f24792ce22fc104114d9c1b01e99247/Screenshot_from_2024-12-06_11-54-08.png)
+
+After uploading or selecting the `.xlsx` file, the user must fill out a few Data Source properties. Once these are completed, the user can proceed to Variable mapping.
+
+![image](uploads/f68fbd5408947a44801aab889b5cdf77/image.png)
+
+
