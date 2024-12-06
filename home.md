@@ -8,3 +8,5 @@
 [4.-User access control](Genetic-samples-user-access-control)
 
 [5.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
+
+[A.-Sample-metadata-attributes](Importing-sample-metadata/{Sample-metadata-attributes})
