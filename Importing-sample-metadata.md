@@ -75,5 +75,8 @@ After uploading or selecting the `.xlsx` file, the user must fill out a few Data
 
 ![image](uploads/f68fbd5408947a44801aab889b5cdf77/image.png)
 
-Variable mapping involves a simple procedure of selecting columns from the `.xlsx` file and matching them to the corresponding columns in the database.
+Variable mapping involves a simple procedure of selecting columns from the `.xlsx` file and matching them to the corresponding columns in the database. For most attributes, there is an option to import the variable from the corresponding **column** or select a **fixed** variable ![image](uploads/8587f5d62f54884dcd4cd930798f10cb/image.png). When the **fixed** option is selected, the same variable entry will be added to all the samples listed in the `.xlsx` file.
+
+If the **fixed** option is selected for attributes that have a code list in the database (e.g., sample type), the user must select the attribute from the dropdown menu of the code list options. If the **fixed** option is selected for attributes without code lists, the user enters a string, which will then be added to all the samples under that attribute.
+
 
