@@ -75,4 +75,5 @@ After uploading or selecting the `.xlsx` file, the user must fill out a few Data
 
 ![image](uploads/f68fbd5408947a44801aab889b5cdf77/image.png)
 
+Variable mapping involves a simple procedure of selecting columns from the `.xlsx` file and matching them to the corresponding columns in the database.
 
