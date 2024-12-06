@@ -48,7 +48,7 @@ The database includes numerous predefined metadata attributes, which are organiz
 
 Two possibilites for metadata entry exist:
  1. **Sample entry form**
- 2. **Bulk import**
+ 2. **Batch import**
 
 ## Sample entry form
 
@@ -58,3 +58,7 @@ Sample entry form is integrated into the web user interface of the database. It 
 
 This will open a new window that enables single sample entry attribute by attribute.
 ![image](uploads/d4e88dfcaf496715cce20bfab1106585/image.png)
+
+## Batch import
+
+Batch import enables users to upload multiple samples whit its metadata at once. To import the samples metadata this way the user must prepare a **MS Excel** `.xlsx` file. Where all the samples and their metadata are listed on one sheet. Column names and the order of columns are not important since the Batch import functionality enables variable mapping.
