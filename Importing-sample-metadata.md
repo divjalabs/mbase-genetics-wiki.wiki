@@ -79,4 +79,8 @@ Variable mapping involves a simple procedure of selecting columns from the `.xls
 
 If the **fixed** option is selected for attributes that have a code list in the database (e.g., sample type), the user must select the attribute from the dropdown menu of the code list options. If the **fixed** option is selected for attributes without code lists, the user enters a string, which will then be added to all the samples under that attribute.
 
+There is also an option called **Save Import Definition**, where the user can save the variable mapping. This is useful if the user wants to reuse the same column-to-attribute connections for future `.xlsx` files. By saving the mapping, the user can quickly apply the same setup to other files without needing to remap the variables each time.
+
+# Updating metadata for existing samples
+
 
