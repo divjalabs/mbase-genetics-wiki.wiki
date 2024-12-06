@@ -83,4 +83,21 @@ There is also an option called **Save Import Definition**, where the user can sa
 
 # Updating metadata for existing samples
 
+Updating metadata for existing samples can be done in the same way as entering new data. 
+
+## Sample edit form
+
+To edit the metadata for a single existing sample, the user must first select one of the samples listed in the table at the bottom of the main window of the genetic samples browser. By clicking on the edit icon, a new window will appear with the sample entry form pre-filled with the existing data. The exist data can be changed or new data added.
+![Screenshot_from_2024-12-06_12-43-09](uploads/6b18d22923a61c88e5478b8da03c5ec3/Screenshot_from_2024-12-06_12-43-09.png)
+
+
+## Batch Edit = Batch Import
+
+The procedure for editing metadata of multiple samples at once is the same as uploading multiple samples. The user must prepare an `.xlsx` file in which the **Sample codes** of the samples they want to edit are listed. Apart from that, the file can also contain any other data the user wants to change or add.
+
+## Batch edit = Batch import
+
+The procedure for editing metadata of multiple samples at once is the same as uploading mulitple samples. The user must prepare an `.xlx˙ in which **Sample codes** of samples he wants to edit are listed. Apart form that the file can also hold any other data the user wants to change or add.
+
+Once the `.xlsx` file is prepared, the user can follow the same steps as for batch import: select **Batch import** from the main window, choose **Samples from XLSX**, and upload the file. The user can then map the columns to the appropriate attributes and proceed with the changes. After confirming the mappings, the selected samples will be updated with the new data from the file.
 
