@@ -44,7 +44,7 @@ The database includes numerous predefined metadata attributes, which are organiz
 | 24  | `organisation_access_ids`        | Organisation access             |           |
 
 
-[All sample metadata attributes]{Importing-sample-metadata
+[All sample metadata attributes](Importing-sample-metadata/{Sample-metadata-attributes})
 
 # Metadata Entry Process
 
