@@ -44,4 +44,17 @@ The database includes numerous predefined metadata attributes, which are organiz
 | 24  | `organisation_access_ids`        | Organisation access             |           |
 
 
+# Metadata Entry Process
 
+Two possibilites for metadata entry exist:
+ 1. **Sample entry form**
+ 2. **Bulk import**
+
+## Sample entry form
+
+Sample entry form is integrated into the web user interface of the database. It is designed for single sample entry. In the main window of genetic samples browser select **New sample**.
+
+![Screenshot_from_2024-12-06_10-41-17](uploads/2ecb09f54ee0e08c200762088e0f6726/Screenshot_from_2024-12-06_10-41-17.png)
+
+This will open a new window that enables single sample entry attribute by attribute.
+![image](uploads/d4e88dfcaf496715cce20bfab1106585/image.png)
