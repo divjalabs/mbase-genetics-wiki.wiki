@@ -95,9 +95,16 @@ To edit the metadata for a single existing sample, the user must first select on
 
 The procedure for editing metadata of multiple samples at once is the same as uploading multiple samples. The user must prepare an `.xlsx` file in which the **Sample codes** of the samples they want to edit are listed. Apart from that, the file can also contain any other data the user wants to change or add.
 
-## Batch edit = Batch import
+Once the `.xlsx` file is prepared, the user can follow the same steps as for batch import: select **Batch import** from the main window, choose **Samples from XLSX**, and upload the file. 
 
-The procedure for editing metadata of multiple samples at once is the same as uploading mulitple samples. The user must prepare an `.xlx˙ in which **Sample codes** of samples he wants to edit are listed. Apart form that the file can also hold any other data the user wants to change or add.
+> After the upload, the user must change the *How would you like to import this data* Data source property from **INSERT** to **UPDATE**  
+![image](uploads/5e855edef38571186f316f590baf2c3b/image.png)
 
-Once the `.xlsx` file is prepared, the user can follow the same steps as for batch import: select **Batch import** from the main window, choose **Samples from XLSX**, and upload the file. The user can then map the columns to the appropriate attributes and proceed with the changes. After confirming the mappings, the selected samples will be updated with the new data from the file.
+The **UPDATE** option ignores the rows of the `.xlsx` file that have unmatched sample codes and updates the defined attributes for samples that have matching sample codes already saved in the database.
+
+The user can then map the columns to the appropriate attributes and proceed with the changes. Keep in mind the **column**/**fixed** ![image](uploads/8587f5d62f54884dcd4cd930798f10cb/image.png) mapping option that also applies here. After confirming the mappings, the selected samples will be updated with the new data from the file. 
+
+
+
+
 
