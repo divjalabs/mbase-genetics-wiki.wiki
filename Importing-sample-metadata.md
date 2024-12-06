@@ -11,3 +11,37 @@ Each samples can have many predefined metadata attributes, that can be separated
  4. Lab attributes
  5. User access attributes
 
+## Mandatory and common metadata attributes
+
+The database includes numerous predefined metadata attributes, which are organized hierarchically. Some attributes are dependent on the selection of others, allowing for dynamic and context-specific metadata entries, with only the most common attributes listed here.
+
+
+| ID  | Database Name                    | Attribute                        | Mandatory |
+|-----|----------------------------------|----------------------------------|-----------|
+| 1   | `sample_code`                    | Sample code                     | *         |
+| 2   | `second_lab_code`                | Second lab code                 |           |
+| 3   | `_licence_name`                  | Licence                         | *         |
+| 4   | `study`                          | Study                           |           |
+| 5   | `organisation`                   | Client                          | *         |
+| 6   | `analysing_lab`                  | Analysis lab                    |           |
+| 7   | `_notes_to_lab`                  | Notes to lab                    |           |
+| 8   | `samplers`                       | Samplers                        |           |
+| 9   | `event_date`                     | Date (YYYY-MM-DD)               | *         |
+| 10  | `crs`                            | Coordinate reference system     |           |
+| 11  | `_location_data.lat`             | Latitude                        | *         |
+| 12  | `_location_data.lon`             | Longitude                       | *         |
+| 13  | `_location_data.additional.lname`| Local name                      |           |
+| 14  | `species_list_id`                | Species                         |           |
+| 15  | `_sample_collection_method`      | Sample collection method        |           |
+| 16  | `_sample_type`                   | Sample type                     | *         |
+| 17  | `_notes`                         | Field notes                     |           |
+| 18  | `ref_animal_id`                  | Reference animal ID             |           |
+| 19  | `genetic_species`                | Genetically determined species  |           |
+| 20  | `gensam_populations_id`          | Population                      |           |
+| 21  | `genetic_sex`                    | Genetically determined sex      |           |
+| 22  | `lab_notes`                      | Lab notes                       |           |
+| 23  | `user_access_ids`                | User access                     |           |
+| 24  | `organisation_access_ids`        | Organisation access             |           |
+
+
+
