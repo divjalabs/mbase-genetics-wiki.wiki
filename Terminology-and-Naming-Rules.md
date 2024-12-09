@@ -41,10 +41,13 @@ However the database stores the alleles by predefined rules:
 |9_1   |Marker1|acc**acg**acc|
 |9     |**Marker2**|accaccacc|
 ## Genotypes
-When importing the data (Table of genotypes) the genotype names must consist of the allele names listed in the Reference table of alleles. The genotype of an individual on a particular marker is represented by allele names separated by whitespace character.ž
+When importing the data (Table of genotypes) the genotype names must consist of the allele names listed in the Reference table of alleles. The genotype of an individual on a particular marker is represented by allele names separated by whitespace character.
 
 When preparing the Table of genotypes for import the user must follow 2 rules:
   1. The allele names in the Reference table of alleles and in Table of genotypes must be the same
   2. Genotype is represented by two allele names separated by whitespace.
 
 As with storing allele data, the same applies to genotype data: when genotypes are stored in the database, they are renamed according to the naming conventions listed in the alleles section.
+
+## Date format
+Although the database accepts various date notation formats it outputs the date or datetime values as `YYYY-MM-DD` or `YYYY-MM-DD HH:MM:SS.SSSS`. 
