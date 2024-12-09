@@ -34,11 +34,6 @@ The condition option allow the user to select the the filtering operation
 ### Value
 Under the value option the user need to specify the desired search term for the filter clause. For attributes that have a code list in the database (e.g., sample type), the user can select the search term form a dropdown menu of the code list options.
 
-### Multiple Filter Clauses
-
-The filtering procedure allows users to apply multiple filter clauses. To filter data that meets the conditions of multiple clauses, the user can add additional filter conditions to the filter table.
-
-
 ### Multiple Filter Clauses  
 
 The filtering procedure allows users to apply multiple filter clauses. To filter data that satisfies multiple clauses, the user adds additional filter conditions to the filter table and then selects the logical operator to define the relationship between the clauses. The database supports two logical operators: `AND` and `OR`.  
@@ -61,6 +56,19 @@ when the filter clause fields are all filled with desired value the user must se
 ![image](uploads/9010e3386e16ddbcc1d11d77d2e450ff/image.png)
 
 To get the filtered data the user must click on the apply button ![image](uploads/3916f2119907fc342c77eddb816aaadc/image.png).
+
+
+### >*Example: Multiple filter clauses*
+
+> Filtering all scat samples collected after 2024-01-01 from the database.
+
+The two filter clauses needed for getting this data would be
+  - `Sample type = scat` 
+  - `Date (YYY-MM-DD)` > 2023-12-31
+
+The logical operator in this case would be `AND˙ since both conditions have to be meet to get the desired samples.
+
+![image](uploads/737f7fa1bee1b1417bd0ca5f1de450ab/image.png)
 
 
 ## Shared
