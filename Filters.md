@@ -12,6 +12,24 @@ The **All filters** button ![image](uploads/38a309e5014e534c7f13907af8fecd0b/ima
 When selecting the **All filters** a new filtering window opens where the user can specify the filtering option:
  - Field
  - Condition
- - Value
+ - Value (appears after selecting the Field option)
  
 ![image](uploads/46a040d40c50286bb63961e5df84d7af/image.png)
+
+### Field
+The field option holds a list of all avalible attrubutes on which the filtering process can be applied
+
+### Condition
+The condition option allow the user to select the the filtering operation
+
+| Operator | Description             | Remarks |
+|----------|-------------------------|---------|
+| `<`      | Field less than Value   |only fields with **numeric** values (eg. `Sample age`)|
+| `>`      | Field more than Value   |only fields with **numeric** values (eg. `Sample age`)|
+| `=`      | Field equal to Value    |only fields with **numeric** values (eg. `Sample age`)         |
+| `<>`     | Field not equal to Value|         |
+| `LIKE`   | Field matches Value pattern (e.g., with wildcards `%`)|only field with **sting** values         |
+
+
+
+
