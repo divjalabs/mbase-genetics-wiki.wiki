@@ -34,8 +34,15 @@ The condition option allow the user to select the the filtering operation
 ### Value
 Under the value option the user need to specify the desired search term for the filter clause. For attributes that have a code list in the database (e.g., sample type), the user can select the search term form a dropdown menu of the code list options.
 
-### Multiple filter clauses
-The all filters procedure allow filtering by multiple filter clauses
+### Multiple Filter Clauses
+
+The filtering procedure allows users to apply multiple filter clauses. To filter data that meets the conditions of multiple clauses, the user can add additional filter conditions to the filter table.
+
+
+### Multiple Filter Clauses  
+
+The filtering procedure allows users to apply multiple filter clauses. To filter data that satisfies multiple clauses, the user adds additional filter conditions to the filter table and then selects the logical operator to define the relationship between the clauses. The database supports two logical operators: `AND` and `OR`.  
+
 
 ### >*Example: One filter clause*
 
