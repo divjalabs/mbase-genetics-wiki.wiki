@@ -50,4 +50,5 @@ There are three option that user can choose by clicking on the slider icon ![ima
 ![image](uploads/e5954db436bfb26f403464a59c8776b0/image.png)
 
 ## Individuals
-The **Individuals** button ![image](uploads/bee8ecf2f3652a8dca9f6132741cb351/image.png)
+
+The **Individuals** button ![image](uploads/bee8ecf2f3652a8dca9f6132741cb351/image.png) serves as a shortcut for filtering samples by the individuals they are associated with.
