@@ -9,7 +9,7 @@ Three filter buttons are avalible for users:
 
 The **All filters** button ![image](uploads/38a309e5014e534c7f13907af8fecd0b/image.png) allow the user to filter the samples based on any available [sample metadata attribute](Importing-sample-metadata/{Sample-metadata-attributes})
 
-When selecting the **All filters** a new filtering window opens where the user can specify the filtering option:
+When selecting the **All filters** a new filtering window opens where the user can specify the filter options:
  - Field
  - Condition
  - Value (appears after selecting the Field option)
