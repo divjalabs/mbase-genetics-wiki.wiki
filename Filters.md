@@ -26,10 +26,14 @@ The condition option allow the user to select the the filtering operation
 |----------|-------------------------|---------|
 | `<`      | Field less than Value   |only fields with **numeric** values (eg. `Sample age`)|
 | `>`      | Field more than Value   |only fields with **numeric** values (eg. `Sample age`)|
-| `=`      | Field equal to Value    |only fields with **numeric** values (eg. `Sample age`)         |
-| `<>`     | Field not equal to Value|         |
+| `=`      | Field equal to Value    |all fields        |
+| `<>`     | Field not equal to Value| only fields with **numeric** values (eg. `Sample age`)          |
 | `LIKE`   | Field matches Value pattern (e.g., with wildcards `%`)|only field with **sting** values         |
 
 
+### Value
 
+## Shared
+
+## Individuals
 
