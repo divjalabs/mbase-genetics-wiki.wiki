@@ -34,6 +34,7 @@ The condition option allow the user to select the the filtering operation
 ### Value
 
 ## Shared
+The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png)
 
 ## Individuals
-
+The **Individuals** button ![image](uploads/bee8ecf2f3652a8dca9f6132741cb351/image.png)
