@@ -32,6 +32,9 @@ The condition option allow the user to select the the filtering operation
 
 
 ### Value
+Under the value option the user need to specify the desired search term for the filter clause. For attributes that have a code list in the database (e.g., sample type), the user can select the search term form a dropdown menu of the code list options.
+
+### >>>*Examples*
 
 ## Shared
 The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png)
