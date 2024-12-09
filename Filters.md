@@ -53,6 +53,8 @@ Procedure:
 when the filter clause fields are all filled with desired value the user must select **Add** ![image](uploads/ac61a39e5f9ecf7e4ce371f8d9477368/image.png), so that the filter clause gets written in the filter table.
 ![image](uploads/9010e3386e16ddbcc1d11d77d2e450ff/image.png)
 
+To get the filtered data the user must click on the apply button ![image](uploads/3916f2119907fc342c77eddb816aaadc/image.png).
+
 
 ## Shared
 The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png) enables users to filter samples based on their [accessibility to the user](Genetic samples-user-access-control).
