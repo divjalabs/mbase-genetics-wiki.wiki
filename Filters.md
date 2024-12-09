@@ -34,7 +34,25 @@ The condition option allow the user to select the the filtering operation
 ### Value
 Under the value option the user need to specify the desired search term for the filter clause. For attributes that have a code list in the database (e.g., sample type), the user can select the search term form a dropdown menu of the code list options.
 
-### >>>*Examples*
+### Multiple filter clauses
+The all filters procedure allow filtering by multiple filter clauses
+
+### >*Example: One filter clause*
+
+>Filtering all scat samples from the database
+
+Filter clause for achieving this would be `Sample type = scat`.
+Procedure:
+  -  under **Field** select `Sample type`.
+  -  under **Condition** select `=`.
+  -  under **Value** select/type in `scat`.
+
+
+![image](uploads/c0d854fc6597aa8deab8ca341e111f1f/image.png)
+
+when the filter clause fields are all filled with desired value the user must select **Add** ![image](uploads/ac61a39e5f9ecf7e4ce371f8d9477368/image.png), so that the filter clause gets written in the filter table.
+![image](uploads/9010e3386e16ddbcc1d11d77d2e450ff/image.png)
+
 
 ## Shared
 The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png) enables users to filter samples based on their [accessibility to the user](Genetic samples-user-access-control).
