@@ -9,8 +9,10 @@
 
 [5.-Exporting Genotypes](Exporting-genotypes) 
 
-[6.-User access control](Genetic-samples-user-access-control)
+[6.-Filters](Filters)
 
-[7.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
+[7.-User access control](Genetic-samples-user-access-control)
 
-[A.-Sample-metadata-attributes](Importing-sample-metadata/{Sample-metadata-attributes})
+[A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
+
+[B.-Sample-metadata-attributes](Importing-sample-metadata/{Sample-metadata-attributes})
