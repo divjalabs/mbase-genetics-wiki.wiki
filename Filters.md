@@ -37,7 +37,17 @@ Under the value option the user need to specify the desired search term for the 
 ### >>>*Examples*
 
 ## Shared
-The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png)
+The **Shared** button ![image](uploads/eabe1a051b2d5ddcd0e5fbbec277beda/image.png) enables users to filter samples based on their [accessibility to the user](Genetic samples-user-access-control).
+There are three option that user can choose by clicking on the slider icon ![image](uploads/918651c458ca3dd487c255f96ef2f6f7/image.png):
+
+1. Shared with me  
+*This option shows the data of other users shared with me or with organisations       I am a member of.*
+2. Shared by me  
+*This option shows the data uploaded by me and shared with other organisations or/and users.*
+3. Uploaded by other  
+*This option shows the data uploaded by others and not shared with you - you can manage this data because you are a module administrator.*
+
+![image](uploads/e5954db436bfb26f403464a59c8776b0/image.png)
 
 ## Individuals
 The **Individuals** button ![image](uploads/bee8ecf2f3652a8dca9f6132741cb351/image.png)
