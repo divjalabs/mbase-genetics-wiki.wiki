@@ -66,7 +66,7 @@ The two filter clauses needed for getting this data would be
   - `Sample type` `=` `scat` 
   - `Date (YYY-MM-DD)` `>` `2023-12-31`
 
-The logical operator in this case would be `AND˙ since both conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table.
+The logical operator in this case would be `AND` since both conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table.
 
 ![image](uploads/737f7fa1bee1b1417bd0ca5f1de450ab/image.png)
 
@@ -76,7 +76,7 @@ The two filter clauses needed for getting this data would be
   -  `Sample type` `=` `scat` 
   -  `Sample type` `=` `urine` 
 
-The logical operator in this case would be `OR˙ since ether of conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table, to change it for `AND` to `OR` the user needs to click on the blue text (AND/OR) inside the cell of the **Operator** column.
+The logical operator in this case would be `OR` since ether of conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table, to change it for `AND` to `OR` the user needs to click on the blue underlined text (AND/OR) inside the cell of the **Operator** column.
 
 ![image](uploads/cfcf6bdff684d91f68a871c3341155fa/image.png)
 
