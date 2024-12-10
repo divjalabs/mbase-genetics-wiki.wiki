@@ -76,7 +76,7 @@ The two filter clauses needed for getting this data would be
   -  `Sample type` `=` `scat` 
   -  `Sample type` `=` `urine` 
 
-The logical operator in this case would be `OR` since ether of conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table, to change it for `AND` to `OR` the user needs to click on the blue underlined text (AND/OR) inside the cell of the **Operator** column.
+The logical operator in this case would be `OR` since ether of conditions have to be meet to get the desired samples. The logical operator can be set in the **Operator** column of filter table, to change it for `AND` to `OR` the user needs to click on the blue text (AND/OR) inside the cell of the **Operator** column.
 
 ![image](uploads/cfcf6bdff684d91f68a871c3341155fa/image.png)
 
