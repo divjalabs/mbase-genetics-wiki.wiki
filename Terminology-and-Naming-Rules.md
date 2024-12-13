@@ -9,10 +9,12 @@
 Names of samples in the database follow a strict naming rules since the the database is setup in a way that the sample code is also the sample database entry unique identifier.
 
 Naming of the samples must follow the following rules:
+
 - Exactly 6 characters.
-- Characters must be selected from: `012345678ACEFHJKLMPTUX`.
-- The first character cannot be a digit.
-- Sample codes on the database level must be unique.
+- All **letters** are **uppercase**.
+- First three [1-3] characters are all **letters from A-Z**.
+- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`.
+- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`.
 
 ## Individuals
 The names of individuals on the database level should be unique.  
