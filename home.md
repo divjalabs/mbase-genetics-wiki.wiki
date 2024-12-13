@@ -17,4 +17,4 @@
 
 [A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
 
-[B.-Sample metadata attributes](Importing-sample-metadata/{Sample-metadata-attributes})
+[B.-Sample metadata attributes](Sample-metadata-attributes)
