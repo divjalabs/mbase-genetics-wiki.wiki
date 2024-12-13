@@ -9,6 +9,7 @@ title: Importing genotypes - input file format and data validation
 
 
 
+
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/3b521ccdc6ab5d1786f353d39516290c/basicrationale.drawio.svg)
 
@@ -152,10 +153,10 @@ There are two options regarding sample codes when importing the data:
 
 **The coding system for the database requires:**
 - Exactly 6 characters.
-- All letters are uppercase
-- First three [1-3] characters are all *letters from A-Z*
-- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`
-- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`
+- All **letters** are **uppercase**.
+- First three [1-3] characters are all **letters from A-Z**.
+- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`.
+- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`.
 
 ### Sample codes use a custom coding system
 
