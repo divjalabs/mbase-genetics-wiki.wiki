@@ -8,6 +8,7 @@ title: Importing genotypes - input file format and data validation
 
 
 
+
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/3b521ccdc6ab5d1786f353d39516290c/basicrationale.drawio.svg)
 
@@ -75,7 +76,7 @@ Given as animal ID x marker matrix.
 
 | Sample | Cl147  | Cl233  | Cl264   | Cl274  | ... | Lup23 | ZFX | ZFY |
 |:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|
-| P2YTII |        |        |         | 57 57  | ... |       | 83 83   | 69 69   |
+| PTYTII |        |        |         | 57 57  | ... |       | 83 83   | 69 69   |
 | WTZMBY | 44 73  | 59 71  | 57 61   | 61 61  | ... | 55 55 | 83 83   | 69 83   |
 | OWXVEN | 44 69  | 55 67  | 61 61   | 57 57  | ... | 55 59 | 83 83   | 83 83   |
 | MPTOXZ | 68 68  | 55 59  | 61_2 69 | 61 61  | ... | 55 55 | 83 83   | 69 83   |
@@ -151,8 +152,10 @@ There are two options regarding sample codes when importing the data:
 
 **The coding system for the database requires:**
 - Exactly 6 characters.
-- Characters must be selected from: `012345678ACEFHJKLMPTUX`
-- The first character cannot be a digit.
+- All letters are uppercase
+- First three [1-3] characters are all *letters from A-Z*
+- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`
+- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`
 
 ### Sample codes use a custom coding system
 
