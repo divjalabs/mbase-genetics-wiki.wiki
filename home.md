@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[0.- Example data generator](Example-data-generator)
+[*Example data generator*](Example-data-generator)
 
 [1.-Importing Sample Metadata](Importing-sample-metadata)
 
