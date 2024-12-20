@@ -99,8 +99,8 @@ The header of the report dialog can have one of the following three values:
    - when the number of genotypes for import (after validation) found in the uploaded XLSX file is 0
    - when the number of imported genotypes is 0. This could happen due to all the corresponding samples in the database having genotype data already present or to insufficient access permissions to upload the genotypes on the corresponding samples.
 
-![image](uploads/cef92a91ba3d62d0758c158c76c736cc/image.png){width=674 height=318}
+![image](uploads/cef92a91ba3d62d0758c158c76c736cc/image.png)
 
-![image](uploads/cfc6d0f3e17bf45e6cc9d74eaaafef07/image.png){width=677 height=324}
+![image](uploads/cfc6d0f3e17bf45e6cc9d74eaaafef07/image.png)
 
-![image](uploads/11fcf4f8c0bf9f71d27a0e6a970d39d1/image.png){width=636 height=310}
+![image](uploads/11fcf4f8c0bf9f71d27a0e6a970d39d1/image.png)
