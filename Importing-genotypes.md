@@ -1,5 +1,5 @@
 ---
-title: Importing genotypes - input file format and data validation
+Importing genotypes - input file format and data validation
 ---
 
 
