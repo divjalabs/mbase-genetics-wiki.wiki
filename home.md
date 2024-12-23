@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[1.-MBase basics](Getting-Started-With-Mbase)
+[1.-Getting Started](Getting-Started-With-Mbase)
 
 [2.-Importing Sample Metadata](Importing-sample-metadata)
 
