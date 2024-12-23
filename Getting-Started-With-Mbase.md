@@ -7,7 +7,12 @@ MBase is an interactive management tool for collecting and sharing data on three
 The Genetic Sampling module of MBase is designed to manage the collection, storage, and analysis of genetic data for large carnivores. It allows users to import and export genotype data, along with associated metadata.
 
 # How to register
-All users must create an account to access MBase. 
+All users must create an account to access MBase. To create a new account you need to select ![image](https://github.com/user-attachments/assets/b49bea98-814f-4d7c-b62d-69d805be2659) on the platform's homepage [TODO:insert homepage].
+
+To complete registration on the portal, you must provide basic information such as your *(user)Name*, *Email*, *Password* and *Country* through the registration form. After submitting, you will gain access as a basic user with limited "view-only" privileges to the database.
+![image](https://github.com/user-attachments/assets/bac9975b-a210-42e6-80cf-ae3e198c9a0b)
+
+
 
 
 >**Language settings**   
