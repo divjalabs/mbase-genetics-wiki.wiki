@@ -1,20 +1,22 @@
 ##### Table of Contents  
-[*Example data generator*](Example-data-generator)
+[1.-MBase basics](Getting-Started-With-Mbase)
 
-[1.-Importing Sample Metadata](Importing-sample-metadata)
+[2.-Importing Sample Metadata](Importing-sample-metadata)
 
-[2.-Importing Genotypes - input file format and data validation](importing-genotypes)
+[3.-Importing Genotypes - input file format and data validation](importing-genotypes)
 
-[3.-Importing Genotypes - user interface](Importing-genotypes---user-interface) 
+[4.-Importing Genotypes - user interface](Importing-genotypes---user-interface) 
 
-[4.-Exporting Sample Metedata](Exporting-sample-metadata) 
+[5.-Exporting Sample Metedata](Exporting-sample-metadata) 
 
-[5.-Exporting Genotypes](Exporting-genotypes) 
+[6.-Exporting Genotypes](Exporting-genotypes) 
 
-[6.-Filters](Filters)
+[7.-Filters](Filters)
 
-[7.-User access control](Genetic-samples-user-access-control)
+[8.-User access control](Genetic-samples-user-access-control)
 
 [A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
 
 [B.-Sample metadata attributes](Sample-metadata-attributes)
+
+[*Example data generator*](Example-data-generator)
