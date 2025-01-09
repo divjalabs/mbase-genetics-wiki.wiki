@@ -1,13 +1,3 @@
----
-title: Importing genotypes  - user interface
----
-
-
-
-
-
-
-
 The `Genotypes Import` dialog is available in the dropdown menu of the `Batch Imports` button.
 
 ![image](uploads/cdf74c70751999d95de723536f8aded7/image.png){width=439 height=144}
