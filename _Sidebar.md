@@ -23,20 +23,3 @@
 [*Example data generator*](Example-data-generator)
 
 
-# Workflow Overview
-
-1. **Getting Started**
-    - Create an MBase account
-2. **Importing Sample Metadata**
-    - Create a sample metadata file
-    - Import the sample metadata file into MBase
-3. **Importing Genotypes**
-    - Create a genotypes file
-    - Import the genotypes file into MBase
-4. **Exporting Sample Metadata**
-    - Export the sample metadata from MBase
-5. **Exporting Genotypes**
-    - Export the genotypes from MBase
-6. **Filters**
-    - Use filters to search for samples and genotypes
-
