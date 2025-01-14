@@ -25,13 +25,11 @@
 
 ## Basic Workflow Overview  
 
-Follow these steps to effectively use the genetic samples database:  
-
 1. **Register an Account:** Start by creating a user account on the platform.  
 2. **Apply for Editor Privileges:** Contact the site’s main administrator to request editor permissions, which are required for data import and modification.  
 3. **Import Sample Metadata:** Use the **Batch Import** feature to upload multiple samples from an `.xlsx` file. Pay attention to the **Column vs. Fixed Variable** options to ensure proper data mapping.  
-4. **Import Genotypes:** Upload genotype data in the same way, ensuring alignment with the database’s allele naming conventions.  
-5. **Filter Data:** Use the filtering tools to explore and narrow down datasets based on your analysis needs.  
-6. **Export Metadata and Genotypes:** Export sample metadata or genotype data as `.xlsx` files. For genotype exports, be aware that the database may automatically apply allele name translations based on predefined rules.  
+4. **Import Genotypes:** Upload genotype data from na `.xlsx`. **Genotype** and **Allele** data has to be saved on two saperate sheets of the same `.xlsx` file.
+5. **Filter Data:** Use the filtering tools to explore and narrow down datasets based on your needs.  
+6. **Export Metadata and Genotypes:** Export sample metadata or genotype data as `.xlsx` files. For genotype exports, be aware that the database may automatically apply allele name translations.  
 
 
