@@ -53,9 +53,9 @@ and *uncompleted* ![image](https://github.com/user-attachments/assets/7ed0b87e-c
 ## Minimum Required Attributes for Genotype Import
 If you want to use the database solely for storing genotypes [LINK TO CHAPTER], some metadata is still required, as each genotype must be linked to a unique sample.
 
- - **Sample code**  
+ - [**Sample code**](Terminology-and-Naming-Rules#samples)  
 Sample code is also the sample database entry unique identifier.
- - **Licence**  
+ - [**Licence**](Genetic-samples-user-access-control#data-ownership-licenses)
 Specifies the data ownership, usage rights, and restrictions. It defines who owns the data, how it can be used, and whether prior consent is required for reproduction or sharing. The licence entry should include contact details for obtaining permissions and information on applicable terms of use.
  - **Analysis lab**  
 Specifies the laboratory responsible for performing the genotyping or importing the samples. This information is crucial for correctly mapping allele names from the standardized database format to the naming conventions used by each laboratory.
