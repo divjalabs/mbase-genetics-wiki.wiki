@@ -1,15 +1,3 @@
----
-Importing genotypes - input file format and data validation
----
-
-
-
-
-
-
-
-
-
 ## Basic rationale
 ![basicrationale.drawio.svg](uploads/3b521ccdc6ab5d1786f353d39516290c/basicrationale.drawio.svg)
 
