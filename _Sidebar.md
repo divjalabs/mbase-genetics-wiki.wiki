@@ -1,5 +1,3 @@
-[**HOME**](home)
-     
 <details>
   <summary>
      <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Getting-Started-With-Mbase">1.-Getting Started</a>
@@ -15,40 +13,97 @@
 
 <details>
   <summary>
-     <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Getting-Started-With-Mbase">2.-Importing Sample Metadata</a>
+     <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Importing-sample-metadata">2.-Importing Sample Metadata</a>
   </summary>
   
   <ul>
-    <li>About Mbase</li>
-    <li>Genetic Sampling Module</li>
-    <li>How to register</li>
-    <li>Accessing the Genetic Samples Module</li>
-    <li>Language settings</li>
+    <li>Overview</li>
+    <li>Sample metadata</li>
+    <li>Metadata Entry Process</li>
+    <li>Updating metadata for existing samples</li>
   </ul>
 </details>
-    
 
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/importing-genotypes">3.-Importing Genotypes - input file format and data validation</a>
+  </summary>
+  
+  <ul>
+    <li>Basic rationale</li>
+    <li>Import data structure</li>
+    <li>Data validation</li>
+    <li>Allele reference table</li>
+    <li>Samples' genotypes table</li>
+  </ul>
+</details>
 
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Importing-genotypes---user-interface">4.-Importing Genotypes - user interface</a>
+  </summary>
+  
+  <ul>
+    <li>Before the import</li>
+    <li>Genotypes data verification</li>
+    <li>After the import</li>
+  </ul>
+</details>
 
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Exporting-sample-metadata">5.-Exporting Sample Metedata</a>
+  </summary>
+</details>
 
-[](Importing-sample-metadata)
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Exporting-genotypes">6.-Exporting Genotypes</a>
+  </summary>
+  
+  <ul>
+    <li>Download Genotypes</li>
+    <li>Allele Names</li>
+    <li>Downloading the Allele Names Mapping Table</li>
+  </ul>
+</details>
 
-[3.-Importing Genotypes - input file format and data validation](importing-genotypes)
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Filters">7.-Filters</a>
+  </summary>
+    <ul>
+    <li>All filters</li>
+    <li>Shared</li>
+    <li>Individuals</li>
+  </ul>
+</details>
 
-[4.-Importing Genotypes - user interface](Importing-genotypes---user-interface) 
+<details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Genetic-samples-user-access-control">8.-User access control</a>
+    </summary>
+        <ul>
+        <li>Data Ownership Licenses</li>
+        </ul>
+</details>
+<details>
+  <summary>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Terminology-and-Naming-Rules">A.-Terminology and Naming Rules</a>
+  </summary>
+  <ul>
+    <li>Terminology</li>
+    <li>Naming Rules</li>
+  </ul>
+</details>
 
-[5.-Exporting Sample Metedata](Exporting-sample-metadata) 
-
-[6.-Exporting Genotypes](Exporting-genotypes) 
-
-[7.-Filters](Filters)
-
-[8.-User access control](Genetic-samples-user-access-control)
-
-[A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
-
-[B.-Sample metadata attributes](Sample-metadata-attributes)
-
-[*Example data generator*](Example-data-generator)
-
-
+<details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Sample-metadata-attributes">B.-Sample metadata attributes</a>
+    </summary>
+</details>
+<details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Example-data-generator">*Example data generator*</a>
+    </summary>
+</details>
