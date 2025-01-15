@@ -1,8 +1,37 @@
 [**HOME**](home)
+     
+<details>
+  <summary>
+     <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Getting-Started-With-Mbase">1.-Getting Started</a>
+  </summary>
+  <ul>
+    <li>About Mbase</li>
+    <li>Genetic Sampling Module</li>
+    <li>How to register</li>
+    <li>Accessing the Genetic Samples Module</li>
+    <li>Language settings</li>
+  </ul>
+</details>
 
-[1.-Getting Started](Getting-Started-With-Mbase)
+<details>
+  <summary>
+     <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Getting-Started-With-Mbase">2.-Importing Sample Metadata</a>
+  </summary>
+  
+  <ul>
+    <li>About Mbase</li>
+    <li>Genetic Sampling Module</li>
+    <li>How to register</li>
+    <li>Accessing the Genetic Samples Module</li>
+    <li>Language settings</li>
+  </ul>
+</details>
+    
 
-[2.-Importing Sample Metadata](Importing-sample-metadata)
+
+
+
+[](Importing-sample-metadata)
 
 [3.-Importing Genotypes - input file format and data validation](importing-genotypes)
 
