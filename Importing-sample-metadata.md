@@ -16,7 +16,7 @@ Each samples can have many predefined metadata attributes, that can be separated
 The database includes numerous predefined metadata attributes, which are organized hierarchically. Some attributes are dependent on the selection of others, allowing for dynamic and context-specific metadata entries, with only the most common attributes listed here.
 
 Imported samples are flagged as as *completed* ![image](https://github.com/user-attachments/assets/ee29ab32-dd3f-42c9-b01c-16be3f9a67d0)
-and *uncompleted* ![image](https://github.com/user-attachments/assets/7ed0b87e-c410-407c-846c-a077ee9282bc) in the main genetic samples browser window. For a sample to get a *completed* flag it needs to have all the mandatory fields present. Although if you do not heave all the necessary metadata for the sample to be flagged as completed or you just want to import the genotype there are minimum required attributes[insert link] to do this successfully.
+and *uncompleted* ![image](https://github.com/user-attachments/assets/7ed0b87e-c410-407c-846c-a077ee9282bc) in the main genetic samples browser window. For a sample to get a *completed* flag it needs to have all the mandatory fields present. Although if you do not heave all the necessary metadata for the sample to be flagged as completed or you just want to import the genotype there are [minimum required attributes] (Importing-sample-metadata#minimum-required-attributes-for-genotype-import) to do this successfully.
 
 
 
