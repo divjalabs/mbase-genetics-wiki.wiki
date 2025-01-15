@@ -30,6 +30,6 @@
 3. **Import Sample Metadata:** Use the **Batch Import** feature to upload multiple samples from an `.xlsx` file. Pay attention to the **Column vs. Fixed Variable** options to ensure proper data mapping.  
 4. **Import Genotypes:** Upload genotype data from na `.xlsx`. **Genotype** and **Allele** data has to be saved on two saperate sheets of the same `.xlsx` file.
 5. **Filter Data:** Use the filtering tools to explore and narrow down datasets based on your needs.  
-6. **Export Metadata and Genotypes:** Export sample metadata or genotype data as `.xlsx` files. For genotype exports, be aware that the database may automatically apply allele name translations.  
+6. **Export Metadata and Genotypes:** Export sample metadata or genotype data as `.xlsx` files. For genotype exports, be aware that the database automatically apply allele name translations.  
 
 
