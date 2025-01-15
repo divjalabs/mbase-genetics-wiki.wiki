@@ -53,13 +53,14 @@ and *uncompleted* ![image](https://github.com/user-attachments/assets/7ed0b87e-c
 ## Minimum Required Attributes for Genotype Import
 If you want to use the database solely for storing genotypes [LINK TO CHAPTER], some metadata is still required, as each genotype must be linked to a unique sample.
 
- - [**Sample code**](Terminology-and-Naming-Rules#samples)  
+ - **Sample code**  
 Sample code is also the sample database entry unique identifier.
- - **Licence**
+ - **Licence**  
 Specifies the data ownership, usage rights, and restrictions. It defines who owns the data, how it can be used, and whether prior consent is required for reproduction or sharing. The licence entry should include contact details for obtaining permissions and information on applicable terms of use.
- - **Client**
- - **Analysis lab**
- - **Sample type**
+ - **Analysis lab**  
+Specifies the laboratory responsible for performing the genotyping or importing the samples. This information is crucial for correctly mapping allele names from the standardized database format to the naming conventions used by each laboratory.
+ - **Sample type**  
+Describes the biological material from which the genetic data was obtained (e.g., tissue, hair, feces). It is a required field as it provides essential context for the sample and can influence genotyping reliability and downstream analysis.
 
 # Metadata Entry Process
 
@@ -120,8 +121,3 @@ Once the `.xlsx` file is prepared, the user can follow the same steps as for bat
 The **UPDATE** option ignores the rows of the `.xlsx` file that have unmatched sample codes and updates the defined attributes for samples that have matching sample codes already saved in the database.
 
 The user can then map the columns to the appropriate attributes and proceed with the changes. Keep in mind the **column**/**fixed** ![image](uploads/8587f5d62f54884dcd4cd930798f10cb/image.png) mapping option that also applies here. After confirming the mappings, the selected samples will be updated with the new data from the file. 
-
-
-
-
-
