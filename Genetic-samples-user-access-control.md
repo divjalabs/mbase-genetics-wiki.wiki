@@ -19,4 +19,27 @@ The data can be shared. User can share his own data and data of the organisation
 - show my data shared with others
 - data of others shared with me or my organisations
 
+# Data Ownership Licenses
+
+The **Data Ownership License** or **Licence**  attribute  in the database defines the legal terms under which the data can be used, shared, or reproduced. It specifies the rights and restrictions imposed by the data owner on the use of genetic sample data. Each data provider must submit its own licence text and licence name.
+
+A typical license statement may include details such as:  
+- The entity responsible for data ownership and maintenance.  
+- Restrictions on data sharing and reproduction without prior consent.  
+- Contact information for requesting permission or further details.  
+
+**Example:**  
+"This data belongs to the **Department of Wildlife Research and Conservation** and is managed and maintained by the **Greenwood Ecology Institute**. Data cannot be used or reproduced in any case without written consent from the data owners. For Terms of Use, please contact: John Doe, Phone: +1 555 123 4567, data.ownership@greenwoodecology.org"
+
+**Why It Matters:**  
+- Ensures clarity on data usage rights.  
+- Protects sensitive genetic information.  
+- Facilitates proper citation and acknowledgment.  
+
+When importing data, specifying the correct license helps ensure compliance with data governance policies and informs users about the legal boundaries of data utilization.
+
+**Adding New Licenses:**  
+Licenses can be added only by the main administrator. To create a new license, you must contact the site administrator with the license details for approval and inclusion in the database.
+
+
  
