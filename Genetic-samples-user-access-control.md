@@ -28,8 +28,8 @@ A typical license statement may include details such as:
 - Restrictions on data sharing and reproduction without prior consent.  
 - Contact information for requesting permission or further details.  
 
-**Example:**  
-"This data belongs to the **Department of Wildlife Research and Conservation** and is managed and maintained by the **Greenwood Ecology Institute**. Data cannot be used or reproduced in any case without written consent from the data owners. For Terms of Use, please contact: John Doe, Phone: +1 555 123 4567, data.ownership@greenwoodecology.org"
+>**Example:**  
+*This data belongs to the **Department of Wildlife Research and Conservation** and is managed and maintained by the **Greenwood Ecology Institute**. Data cannot be used or reproduced in any case without written consent from the data owners. For Terms of Use, please contact: John Doe, Phone: +1 555 123 4567, data.ownership@greenwoodecology.org*
 
 **Why It Matters:**  
 - Ensures clarity on data usage rights.  
