@@ -25,11 +25,11 @@
 
 ## Basic Workflow Overview  
 
-1. **Register an Account:** Start by creating a user account on the platform.  
+1. [**Register an Account:**](Getting-Started-With-Mbase#how-to-register) Start by creating a user account on the platform.  
 2. **Apply for Editor Privileges:** Contact the site’s main administrator to request editor permissions, which are required for data import and modification.  
-3. **Import Sample Metadata:** Use the **Batch Import** feature to upload multiple samples from an `.xlsx` file. Pay attention to the **Column vs. Fixed Variable** options to ensure proper data mapping.  
-4. **Import Genotypes:** Upload genotype data from na `.xlsx`. **Genotype** and **Allele** data has to be saved on two saperate sheets of the same `.xlsx` file.
-5. **Filter Data:** Use the filtering tools to explore and narrow down datasets based on your needs.  
+3. [**Import Sample Metadata:**](Importing-sample-metadata) Use the **Batch Import** feature to upload multiple samples from an `.xlsx` file. Pay attention to the **Column vs. Fixed Variable** options to ensure proper data mapping. Provide at least the [minimum required attributes for genotype import](Importing-sample-metadata#minimum-required-attributes-for-genotype-import)
+4. [**Import Genotypes:**](Importing-genotypes---user-interface) Upload genotype data from na `.xlsx`. **Genotype** and **Allele** data has to be saved on two saperate sheets of the same `.xlsx` file.
+5. [**Filter Data:**](Filters) Use the filtering tools to explore and narrow down datasets based on your needs.  
 6. **Export Metadata and Genotypes:** Export sample metadata or genotype data as `.xlsx` files. For genotype exports, be aware that the database automatically apply allele name translations.  
 
 
