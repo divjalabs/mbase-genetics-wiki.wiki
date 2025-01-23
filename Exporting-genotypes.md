@@ -22,10 +22,17 @@ There are two options for accessing Allele Names Mapping Table:
  2. Download Allele Names Mapping Table for particular upload of genotypes (**Upload-Specific Allele Names Mapping Table"**)
 
 ### Lab Allele Names Mapping Table
+Lab allele names mapping table is created for each lab/organization separately. This process is initiated when the user selects analysis lab while [uploading genotypes](Importing-genotypes---user-interface#before-the-import). To download this table the user needs to navigate to **Export** -> **Allele name map**, after which a new window opens where the user can select organization/laboratory for which he wants to download Allele Names Mapping Table.
+
+![image](https://github.com/user-attachments/assets/e2d615ec-61b9-4113-835a-1b3526a94dbe)
+
+![image](https://github.com/user-attachments/assets/35584a55-56b5-4e8d-9773-1944cc9af41a)
+
+
 
 ### Upload-Specific Allele Names Mapping Table
 
-The allele names mapping table can be downloaded after a successful import of genotype data by selecting the **Download allele mapping table** button:  
+The upload-specific allele names mapping table can be downloaded after a successful import of genotype data by selecting the **Download allele mapping table** button:  
 ![image](uploads/cef92a91ba3d62d0758c158c76c736cc/image.png)  
 
 The table is also accessible at any time from the **List of genotypes imports** (**Batch imports** -> **List of genotypes imports**).  
