@@ -17,7 +17,12 @@ To complete registration on the portal, you must provide basic information such 
 To access editor or administrator privileges for the genetic samples module, your account must be promoted by the main administrator. This process ensures that only authorized users can modify or manage the data, safeguarding the integrity and reliability of the database.
 
 # Accessing the Genetic Samples Module
-After successful registration and acquiring the necessary privileges, users can navigate to the genetic samples browser by selecting the menu button ![image](https://github.com/user-attachments/assets/358789ef-32d9-4f20-9e4d-9ff7ec44171d) located on the top left side of the page. 
+After successful registration and acquiring the necessary privileges, users can navigate to the genetic samples browser by selecting the menu button ![image](https://github.com/user-attachments/assets/358789ef-32d9-4f20-9e4d-9ff7ec44171d) located on the top left side of the page.
+
+## Genetic Samples Module Overview
+
+![module_landing_page](https://github.com/user-attachments/assets/6ee4f4c3-1751-4e33-8eef-8f58c51ea7a7)
+
 
 # Language settings   
 The default language Mbase is Slovenian. The language can be changed by selecting the ![image](https://github.com/user-attachments/assets/675192f8-a421-4a41-88bb-29567a84f057) drop down menu at the top right corner of the webpage. Currently supported languages for Genetic Sampling module are: *English*, *Italian*, *German*, *Slovenian* and *Croatian*.  
