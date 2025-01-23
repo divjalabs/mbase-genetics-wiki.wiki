@@ -19,10 +19,19 @@ To access editor or administrator privileges for the genetic samples module, you
 # Accessing the Genetic Samples Module
 After successful registration and acquiring the necessary privileges, users can navigate to the genetic samples browser by selecting the menu button ![image](https://github.com/user-attachments/assets/358789ef-32d9-4f20-9e4d-9ff7ec44171d) located on the top left side of the page.
 
-## Genetic Samples Module Overview
+## Genetic Samples Browser Overview
+
+Genetic Samples Browser consists of 4 main building blocks:
+ 1. **Main page header**  
+    access to language, user account settings and main menu button
+ 2. **Actions menu**  
+    access to actions like Filters, Import and Export options
+ 3. **Map**  
+    spatial representation of samples shown in (4) metadata overview table
+ 4. **Metadata overview table**  
+    table that show the basic metadata information of (filtered) samples, also allows for single sample editing
 
 ![module_landing_page](https://github.com/user-attachments/assets/6ee4f4c3-1751-4e33-8eef-8f58c51ea7a7)
-
 
 # Language settings   
 The default language Mbase is Slovenian. The language can be changed by selecting the ![image](https://github.com/user-attachments/assets/675192f8-a421-4a41-88bb-29567a84f057) drop down menu at the top right corner of the webpage. Currently supported languages for Genetic Sampling module are: *English*, *Italian*, *German*, *Slovenian* and *Croatian*.  
