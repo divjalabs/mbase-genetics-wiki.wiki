@@ -13,7 +13,9 @@
 
 [7.-Filters](Filters)
 
-[8.-User access control](Genetic-samples-user-access-control)
+[8.- Bulk actions on uploaded samples](Bulk-actions-on-uploaded-samples)
+
+[9.-User access control](Genetic-samples-user-access-control)
 
 [A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
 
