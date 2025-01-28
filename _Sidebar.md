@@ -59,6 +59,13 @@
 </details>
 
 <details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Deleting-samples-or-genotypes">7.-Deleting samples or genotypes</a>
+    </summary>
+</details>
+
+
+<details>
   <summary>
     <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Exporting-genotypes">6.-Exporting Genotypes</a>
   </summary>
@@ -104,6 +111,7 @@
         <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Sample-metadata-attributes">B.-Sample metadata attributes</a>
     </summary>
 </details>
+
 <details>
     <summary>
         <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Example-data-generator">*Example data generator*</a>
