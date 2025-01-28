@@ -11,11 +11,13 @@
 
 [6.-Exporting Genotypes](Exporting-genotypes) 
 
-[7.-Filters](Filters)
+[7.-Deleting samples or genotypes](Deleting-samples-or-genotypes)
 
-[8.- Bulk actions on uploaded samples](Bulk-actions-on-uploaded-samples)
+[8.-Filters](Filters)
 
-[9.-User access control](Genetic-samples-user-access-control)
+[9.- Bulk actions on uploaded samples](Bulk-actions-on-uploaded-samples)
+
+[10.-User access control](Genetic-samples-user-access-control)
 
 [A.-Terminology and Naming Rules](Terminology-and-Naming-Rules)
 
