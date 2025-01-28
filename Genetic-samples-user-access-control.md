@@ -1,3 +1,5 @@
+# User access control
+
 The database allow for multiple different levels of sample data "visibility" to other users. This can be achieved trough combining access control to the sample based on two criteria:
  1. access control for individual users
  2. access control for groups of users (organizations)
@@ -18,6 +20,11 @@ The data can be shared. User can share his own data and data of the organisation
 - show my private data
 - show my data shared with others
 - data of others shared with me or my organisations
+
+## Access control setup
+
+
+
 
 # Data Ownership Licenses
 
