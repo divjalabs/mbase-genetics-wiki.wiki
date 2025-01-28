@@ -58,12 +58,6 @@
   </summary>
 </details>
 
-<details>
-    <summary>
-        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Deleting-samples-or-genotypes">7.-Deleting samples or genotypes</a>
-    </summary>
-</details>
-
 
 <details>
   <summary>
@@ -77,9 +71,17 @@
   </ul>
 </details>
 
+
+<details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Deleting-samples-or-genotypes">7.-Deleting samples or genotypes</a>
+    </summary>
+</details>
+
+
 <details>
   <summary>
-    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Filters">7.-Filters</a>
+    <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Filters">8.-Filters</a>
   </summary>
     <ul>
     <li>All filters</li>
@@ -88,9 +90,18 @@
   </ul>
 </details>
 
+
 <details>
     <summary>
-        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Genetic-samples-user-access-control">8.-User access control</a>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Bulk-actions-on-uploaded-samples">9.- Bulk actions on uploaded samples</a>
+    </summary>
+</details>
+
+
+
+<details>
+    <summary>
+        <a href="https://github.com/divjalabs/mbase-genetics-wiki/wiki/Genetic-samples-user-access-control">10.-User access control</a>
     </summary>
         <ul>
         <li>Data Ownership Licenses</li>
