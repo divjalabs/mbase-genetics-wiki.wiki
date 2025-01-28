@@ -1,0 +1,1 @@
+Individual samples **without genotypes** can be deleted by selecting the **trash** ![image](https://github.com/user-attachments/assets/c260b7b4-c81f-46d2-b9dd-b3071cbf93b1) incon in the first row of the [Metadata overview table](Getting-Started-With-Mbase#genetic-samples-browser-overview).
