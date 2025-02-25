@@ -23,7 +23,20 @@ The data can be shared. User can share his own data and data of the organisation
 
 ## Access control setup
 
+Without any specific actions the samples metadata and/or genotype data are visible just to the user that uploaded the data. To make your data visible to others you must share it with a group of users (organization) or individual users.
 
+> **IMPORTANT NOTE**  
+> Even if the user is member of one or many organizations the **data** the user uploads is **not automatically shared** with all the users that are a part of the organization(s). To share the data with the users organization the user who uploads the data has to do this manualy.
+
+### Sharing a single sample
+Sample sharing for single sample can be done by the `User access` and `Organisation access` fields at the end of the sample metadata entry form.
+
+![image](https://github.com/user-attachments/assets/6b0252e2-22ad-429a-80cd-802ed3b4647d)
+
+
+![image](https://github.com/user-attachments/assets/aa499788-139f-483c-9d08-95760bfbe7a8)
+
+If the user is entering the metadata trough the [entry form](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Importing-sample-metadata#sample-entry-form) this is the optimal way to set user permissions.
 
 
 # Data Ownership Licenses
