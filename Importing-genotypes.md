@@ -148,4 +148,6 @@ There are two options regarding sample codes when importing the data:
 
 ### Sample codes use a custom coding system
 
-All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.[small_example.xlsx]
+All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.
+
+[small_example.xlsx]
