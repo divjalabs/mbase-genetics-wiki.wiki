@@ -29,7 +29,7 @@ Without any specific actions the samples metadata and/or genotype data are visib
 > Even if the user is member of one or many organizations the **data** the user uploads is **not automatically shared** with all the users that are a part of the organization(s). To share the data with the users organization the user who uploads the data has to do this manualy.
 
 ### Sharing a single sample
-Sample sharing for single sample can be done by the `User access` and `Organisation access` fields at the end of the sample metadata entry form.
+Sample sharing for single sample can be done by the `User access` and `Organisation access` fields at the end of the [sample metadata entry form](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Importing-sample-metadata#sample-entry-form).
 
 ![image](https://github.com/user-attachments/assets/6b0252e2-22ad-429a-80cd-802ed3b4647d)
 
@@ -37,6 +37,14 @@ Sample sharing for single sample can be done by the `User access` and `Organisat
 ![image](https://github.com/user-attachments/assets/aa499788-139f-483c-9d08-95760bfbe7a8)
 
 If the user is entering the metadata trough the [entry form](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Importing-sample-metadata#sample-entry-form) this is the optimal way to set user permissions.
+
+### Sharing multiple samples at once
+Sample sharing can also be achieved trough ![image](https://github.com/user-attachments/assets/bf280891-7c67-4792-8d96-1b4277e36408) menu.
+The user must first select the samples to share by marking them with a checkmark. And than select the `Add access premissions` form the *Actions on slelected samples* menu.
+
+![image](https://github.com/user-attachments/assets/f61cff11-77af-4302-b49c-4109a9fbdf56)
+
+A new popup will open with the `User access` and `Organisation access` fields
 
 
 # Data Ownership Licenses
