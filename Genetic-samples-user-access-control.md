@@ -44,8 +44,9 @@ The user must first select the samples to share by marking them with a checkmark
 
 ![image](https://github.com/user-attachments/assets/f61cff11-77af-4302-b49c-4109a9fbdf56)
 
-A new popup will open with the `User access` and `Organisation access` fields
+A new popup will open with the `User access` and `Organisation access` fields.
 
+![Screenshot from 2025-02-25 13-40-41](https://github.com/user-attachments/assets/62352204-923a-400b-a92a-1a22bb200052)
 
 # Data Ownership Licenses
 
