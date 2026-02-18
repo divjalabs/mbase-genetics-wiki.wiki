@@ -6,15 +6,17 @@
 
 # Naming Rules
 ## Samples
-Names of samples in the database follow a strict naming rules since the the database is setup in a way that the sample code is also the sample database entry unique identifier.
+Names of samples in the database follow a naming rules since the the database is setup in a way that the sample code is also the sample database entry unique identifier.
 
 Naming of the samples must follow the following rules:
 
-- Exactly 6 characters.
-- All **letters** are **uppercase**.
-- First three [1-3] characters are all **letters from A-Z**.
-- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`.
-- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`.
+- **Length**: 1–20 characters inclusive
+- **Allowed characters**:
+  - English letters (a–z and A–Z)
+  - Digits (0–9)
+  - Period `.`, underscore `_`, hyphen `-`, forward slash `/`, backslash `\`, opening `(`, closing `)`
+- **Disallowed**: spaces, or any other symbols not listed above
+- **Regex notation**: `^[a-zA-Z0-9._\-/\\()]{1,20}$`
 
 ## Individuals
 The names of individuals on the database level should be unique.  
