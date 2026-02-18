@@ -139,15 +139,7 @@ There are two options regarding sample codes when importing the data:
 
 ---
 
-**The coding system for the database requires:**
-- Exactly 6 characters.
-- All **letters** are **uppercase**.
-- First three [1-3] characters are all **letters from A-Z**.
-- Second three [4-6] characters are must be selected from: `012345678ACEFHJKLMPTUX`.
-- regex notation `^[A-Z]{3}[012345678ACEFHJKLMPTUX]{3}$`.
+[**Sample code naming requirements**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Terminology-and-Naming-Rules#samples)  
+If you're sample names do not follow the rules there is the possibility to let the database assign random sample codes, and the codes you are using will be stored under the [**second_lab_code**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Sample-metadata-attributes) attribute.
 
-### Sample codes use a custom coding system
-
-All the samples with a valid genotypes are going to be imported. Random database sample code will be generated and your sample code will be stored in the 2nd lab code field.
-
-[small_example.xlsx]
+---
