@@ -70,7 +70,7 @@ Given as animal ID x marker matrix.
 | MPTOXZ | 68 68  | 55 59  | 61_2 69 | 61 61  | ... | 55 55 | 83 83   | 69 83   |
 | AEGBXJ | 68 68  | 55 59  | 61_2 69 | 57 61  | ... | 55 59 | 83 83   | 83 83   |
 
-For alternative import structures such as separate columns for each allele and tidy/long tables, refer to the [Other Genotype Import Formats](other-genotype-import-formats) section below.
+For alternative import structures such as separate columns for each allele and tidy/long tables, refer to the [Other Genotype Import Formats](Other-Getnotype-Import-Formats) section below.
 
 ## Data validation
 1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
