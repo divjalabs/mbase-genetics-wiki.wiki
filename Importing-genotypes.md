@@ -71,6 +71,82 @@ Given as animal ID x marker matrix.
 | AEGBXJ | 68 68  | 55 59  | 61_2 69 | 57 61  | ... | 55 59 | 83 83   | 83 83   |
 
 
+## Data validation
+1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
+
+2. The genotype page is validated with the filtered reference table data (rows with missing allele name, marker or sequence field removed) against the following criteria:
+   - empty sample code
+   - sample code in wrong format
+   - missing allele pair
+   - unreferenced allele name
+   - multiplicated sample row
+
+> **IMPORTANT NOTE**: All the rows in the allele reference table data which are not referenced from the genotypes table are discarded.
+
+3. The referenced alleles from the allele reference table are checked for the:
+ - repeated sequence with different allele name
+ - repeated allele name with different sequence
+
+---
+
+If all the conditions from the step 2 and 3 are satisfied then:
+- the duplicates are removed from the referenced alleles in the allele reference table
+- the genotypes are imported into the database following the database allele naming schema
+- the user is presented with the "Import successful" page and possibility to download the mapping between the imported allele names and the allele names defined by the database. Additionally, the import report consists of number of newly added samples with genotype and number of existing samples where the genotype was added. 
+
+## Allele reference table
+- 1st line is assumed to be header and is ignored in the import, the columns are to be in the following order:
+   - allele name
+   - marker
+   - nucleotid sequence 
+
+> **IMPORTANT NOTE:** If any of the upper field values is missing in the row, then the row is discarded from the import. All the discarded rows are listed in the import report.
+
+After the import allele sequence reference table is imported and filtered for the missing field values and duplicated rows two conditions are validated:
+
+1. the same sequence on the same marker is to have the same name
+2. different sequence on the same marker is not to have the same name
+
+[image](uploads/80c6cc1c1579fbe3e6de42cf4493ca0f/image.png)
+
+|allele|marker|sequence|does not conform <br> to condition 1|does not conform <br> to condition 1|
+|:----:|:----:|:----:|:----:|:----:|
+|5|LUP2|AAGAA|**X**||
+|5_2|LUP2|AAGAA|**X**|**X**|
+|5_2|LUP2|GAAGA||**X**|
+|5|Cl274|AAGAA|||
+
+According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
+
+Only uniquely identifiable combinations will be imported.
+
+For every imported sequence-marker pair, the originally imported names can be downloaded.
+
+## Samples' genotypes table
+- in the first column of this table sample codes are expected. 
+- the first row must containt marker names. The first field (A1:1) is ignored as it is the header of sample codes column.
+
+There are two options regarding sample codes when importing the data:
+
+- sample codes follow the coding system in the database
+- sample codes use a custom coding system
+
+### Sample codes follow the coding system in the database
+
+- if a sample with the same code exists in the database but lacks genotype information, the genotype from the uploaded sample will be added to it.
+- if a sample with the same code exists in the database and already has genotype information, the genotype from the uploaded sample will not be imported.
+- if a sample with the specific code does not exist in the database, it will be added along with the genotype information from the uploaded sample.
+
+---
+
+[**Sample code naming requirements**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Terminology-and-Naming-Rules#samples)  
+If you're sample names do not follow the rules there is the possibility to let the database assign random sample codes, and the codes you are using will be stored under the [**second_lab_code**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Sample-metadata-attributes) attribute.
+
+---
+
+
+## Other Getnotype Import Formats
+
 | | *marker 1 (m<sub>1</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 1 (m<sub>1</sub>)*<br>*allele 2 (a<sub>2</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 2 (a<sub>2</sub>)* | ... | *marker n (m<sub>n</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker n (m<sub>n</sub>)*<br>*allele 2 (a<sub>2</sub>)* |
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | *sample 1 (s<sub>1</sub>)* | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>2</sub> | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>2</sub> | ... | *s*<sub>1</sub>*m*<sub>n</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
@@ -146,75 +222,3 @@ Given as animal ID x marker matrix.
 
 
 
-## Data validation
-1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
-
-2. The genotype page is validated with the filtered reference table data (rows with missing allele name, marker or sequence field removed) against the following criteria:
-   - empty sample code
-   - sample code in wrong format
-   - missing allele pair
-   - unreferenced allele name
-   - multiplicated sample row
-
-> **IMPORTANT NOTE**: All the rows in the allele reference table data which are not referenced from the genotypes table are discarded.
-
-3. The referenced alleles from the allele reference table are checked for the:
- - repeated sequence with different allele name
- - repeated allele name with different sequence
-
----
-
-If all the conditions from the step 2 and 3 are satisfied then:
-- the duplicates are removed from the referenced alleles in the allele reference table
-- the genotypes are imported into the database following the database allele naming schema
-- the user is presented with the "Import successful" page and possibility to download the mapping between the imported allele names and the allele names defined by the database. Additionally, the import report consists of number of newly added samples with genotype and number of existing samples where the genotype was added. 
-
-## Allele reference table
-- 1st line is assumed to be header and is ignored in the import, the columns are to be in the following order:
-   - allele name
-   - marker
-   - nucleotid sequence 
-
-> **IMPORTANT NOTE:** If any of the upper field values is missing in the row, then the row is discarded from the import. All the discarded rows are listed in the import report.
-
-After the import allele sequence reference table is imported and filtered for the missing field values and duplicated rows two conditions are validated:
-
-1. the same sequence on the same marker is to have the same name
-2. different sequence on the same marker is not to have the same name
-
-[image](uploads/80c6cc1c1579fbe3e6de42cf4493ca0f/image.png)
-
-|allele|marker|sequence|does not conform <br> to condition 1|does not conform <br> to condition 1|
-|:----:|:----:|:----:|:----:|:----:|
-|5|LUP2|AAGAA|**X**||
-|5_2|LUP2|AAGAA|**X**|**X**|
-|5_2|LUP2|GAAGA||**X**|
-|5|Cl274|AAGAA|||
-
-According to the user's preference (as selected in the import dialog), the offending rows are either imported following the database naming schema or discarded from the import process.
-
-Only uniquely identifiable combinations will be imported.
-
-For every imported sequence-marker pair, the originally imported names can be downloaded.
-
-## Samples' genotypes table
-- in the first column of this table sample codes are expected. 
-- the first row must containt marker names. The first field (A1:1) is ignored as it is the header of sample codes column.
-
-There are two options regarding sample codes when importing the data:
-
-- sample codes follow the coding system in the database
-- sample codes use a custom coding system
-
-### Sample codes follow the coding system in the database
-
-- if a sample with the same code exists in the database but lacks genotype information, the genotype from the uploaded sample will be added to it.
-- if a sample with the same code exists in the database and already has genotype information, the genotype from the uploaded sample will not be imported.
-- if a sample with the specific code does not exist in the database, it will be added along with the genotype information from the uploaded sample.
-
----
-
-[**Sample code naming requirements**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Terminology-and-Naming-Rules#samples)  
-If you're sample names do not follow the rules there is the possibility to let the database assign random sample codes, and the codes you are using will be stored under the [**second_lab_code**](https://github.com/divjalabs/mbase-genetics-wiki/wiki/Sample-metadata-attributes) attribute.
-
----
