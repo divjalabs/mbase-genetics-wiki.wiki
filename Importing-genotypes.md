@@ -148,7 +148,15 @@ If you're sample names do not follow the rules there is the possibility to let t
 
 ## Other Getnotype Import Formats
 
-explanation here
+In addition to the standard single-column genotype matrix (where both alleles share a single cell, e.g., `57 57`), the importer supports two alternative data layouts:
+
+### 1. Split-Allele Matrix Format (Wide)
+In this layout, each diploid marker is split across two adjacent columns—one for each allele (designated by an `_1` and `_2` suffix). The sample identifiers remain in the first column:
+
+- **Row identifiers:** Sample IDs (*s*<sub>1</sub>, *s*<sub>2</sub>, ..., *s*<sub>n</sub>)
+- **Column headers:** Marker name followed by allele index (`<marker>_1`, `<marker>_2`)
+- **Cell values:** Individual allele names/identifiers (*s*<sub>i</sub>*m*<sub>j</sub>*a*<sub>k</sub>)
+
 
 | | *marker 1 (m<sub>1</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 1 (m<sub>1</sub>)*<br>*allele 2 (a<sub>2</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 2 (a<sub>2</sub>)* | ... | *marker n (m<sub>n</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker n (m<sub>n</sub>)*<br>*allele 2 (a<sub>2</sub>)* |
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -165,7 +173,13 @@ explanation here
 | *MPTOXZ* | 68 | 68 | 55 | 59 | 61_2 | 69 | 61 | 61 | ... | 55 | 55 | 83 | 83 | 69 | 83 |
 | *AEGBXJ* | 68 | 68 | 55 | 59 | 61_2 | 69 | 57 | 61 | ... | 55 | 59 | 83 | 83 | 83 | 83 |
 
+### 2. Long/Tidy Format
+In this tall layout, every individual allele observation occupies its own row rather than spanning across columns:
 
+- **Sample:** Sample ID (*s*)
+- **Marker:** Marker name (*m*)
+- **Allele:** Allele copy index (`1` or `2`)
+- **Value:** Observed allele name/call
 
 | *sample (s)* | *marker (m)* | *allele (a)* | *value* |
 |:---|:---|:---|:---:|
