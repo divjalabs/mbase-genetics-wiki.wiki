@@ -165,6 +165,8 @@ In this layout, each diploid marker is split across two adjacent columns—one f
 | ... | ... | ... | ... | ... | ... | ... | ... |
 | *sample n (s<sub>n</sub>)* | *s*<sub>n</sub>*m*<sub>1</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>1</sub>*a*<sub>2</sub> | *s*<sub>n</sub>*m*<sub>2</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>2</sub>*a*<sub>2</sub> | ... | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
 
+**EXAMPLE**
+
 | | *Cl147_1* | *Cl147_2* | *Cl233_1* | *Cl233_2* | *Cl264_1* | *Cl264_2* | *Cl274_1* | *Cl274_2* | ... | *Lup23_1* | *Lup23_2* | *ZFX_1* | *ZFX_2* | *ZFY_1* | *ZFY_2* |
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | *PTYTII* | | | | | | | 57 | 57 | ... | | | 83 | 83 | 69 | 69 |
@@ -194,6 +196,8 @@ In this tall layout, every individual allele observation occupies its own row ra
 | ... | ... | ... | ... |
 | *sample n (s<sub>n</sub>)* | *marker n (m<sub>n</sub>)* | *allele 1 (a<sub>1</sub>)* | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>1</sub> |
 | *sample n (s<sub>n</sub>)* | *marker n (m<sub>n</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+
+**EXAMPLE**
 
 | Sample | Marker | Allele | Value |
 |:---|:---|:---:|:---:|
