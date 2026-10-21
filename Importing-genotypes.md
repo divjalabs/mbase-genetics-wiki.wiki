@@ -51,7 +51,6 @@ Given as animal ID x marker matrix.
 | ...                | ...                          | ...                          | ... | ...                          |
 | *sample n (s<sub>n</sub>)* | genotype <br> m<sub>1</sub>s<sub>n</sub> | genotype <br> m<sub>2</sub>s<sub>n</sub> | ... | genotype <br> m<sub>n</sub>s<sub>n</sub> |
 
-
 **TABLE FORMATING**
 
  - **First column** must give the information about sample code. 
@@ -70,6 +69,82 @@ Given as animal ID x marker matrix.
 | OWXVEN | 44 69  | 55 67  | 61 61   | 57 57  | ... | 55 59 | 83 83   | 83 83   |
 | MPTOXZ | 68 68  | 55 59  | 61_2 69 | 61 61  | ... | 55 55 | 83 83   | 69 83   |
 | AEGBXJ | 68 68  | 55 59  | 61_2 69 | 57 61  | ... | 55 59 | 83 83   | 83 83   |
+
+
+| | *marker 1 (m<sub>1</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 1 (m<sub>1</sub>)*<br>*allele 2 (a<sub>2</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)*<br>*allele 2 (a<sub>2</sub>)* | ... | *marker n (m<sub>n</sub>)*<br>*allele 1 (a<sub>1</sub>)* | *marker n (m<sub>n</sub>)*<br>*allele 2 (a<sub>2</sub>)* |
+|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| *sample 1 (s<sub>1</sub>)* | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>2</sub> | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>2</sub> | ... | *s*<sub>1</sub>*m*<sub>n</sub>*a*<sub>1</sub> | *s*<sub>1</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+| *sample 2 (s<sub>2</sub>)* | *s*<sub>2</sub>*m*<sub>1</sub>*a*<sub>1</sub> | *s*<sub>2</sub>*m*<sub>1</sub>*a*<sub>2</sub> | *s*<sub>2</sub>*m*<sub>2</sub>*a*<sub>1</sub> | *s*<sub>2</sub>*m*<sub>2</sub>*a*<sub>2</sub> | ... | *s*<sub>2</sub>*m*<sub>n</sub>*a*<sub>1</sub> | *s*<sub>2</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+| ... | ... | ... | ... | ... | ... | ... | ... |
+| *sample n (s<sub>n</sub>)* | *s*<sub>n</sub>*m*<sub>1</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>1</sub>*a*<sub>2</sub> | *s*<sub>n</sub>*m*<sub>2</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>2</sub>*a*<sub>2</sub> | ... | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>1</sub> | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+
+| | *Cl147_1* | *Cl147_2* | *Cl233_1* | *Cl233_2* | *Cl264_1* | *Cl264_2* | *Cl274_1* | *Cl274_2* | ... | *Lup23_1* | *Lup23_2* | *ZFX_1* | *ZFX_2* | *ZFY_1* | *ZFY_2* |
+|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| *PTYTII* | | | | | | | 57 | 57 | ... | | | 83 | 83 | 69 | 69 |
+| *WTZMBY* | 44 | 73 | 59 | 71 | 57 | 61 | 61 | 61 | ... | 55 | 55 | 83 | 83 | 69 | 83 |
+| *OWXVEN* | 44 | 69 | 55 | 67 | 61 | 61 | 57 | 57 | ... | 55 | 59 | 83 | 83 | 83 | 83 |
+| *MPTOXZ* | 68 | 68 | 55 | 59 | 61_2 | 69 | 61 | 61 | ... | 55 | 55 | 83 | 83 | 69 | 83 |
+| *AEGBXJ* | 68 | 68 | 55 | 59 | 61_2 | 69 | 57 | 61 | ... | 55 | 59 | 83 | 83 | 83 | 83 |
+
+
+
+| *sample (s)* | *marker (m)* | *allele (a)* | *value* |
+|:---|:---|:---|:---:|
+| *sample 1 (s<sub>1</sub>)* | *marker 1 (m<sub>1</sub>)* | *allele 1 (a<sub>1</sub>)* | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>1</sub> |
+| *sample 1 (s<sub>1</sub>)* | *marker 1 (m<sub>1</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>1</sub>*m*<sub>1</sub>*a*<sub>2</sub> |
+| *sample 1 (s<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)* | *allele 1 (a<sub>1</sub>)* | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>1</sub> |
+| *sample 1 (s<sub>1</sub>)* | *marker 2 (m<sub>2</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>1</sub>*m*<sub>2</sub>*a*<sub>2</sub> |
+| ... | ... | ... | ... |
+| *sample 1 (s<sub>1</sub>)* | *marker n (m<sub>n</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>1</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+| *sample 2 (s<sub>2</sub>)* | *marker 1 (m<sub>1</sub>)* | *allele 1 (a<sub>1</sub>)* | *s*<sub>2</sub>*m*<sub>1</sub>*a*<sub>1</sub> |
+| *sample 2 (s<sub>2</sub>)* | *marker 1 (m<sub>1</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>2</sub>*m*<sub>1</sub>*a*<sub>2</sub> |
+| ... | ... | ... | ... |
+| *sample n (s<sub>n</sub>)* | *marker n (m<sub>n</sub>)* | *allele 1 (a<sub>1</sub>)* | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>1</sub> |
+| *sample n (s<sub>n</sub>)* | *marker n (m<sub>n</sub>)* | *allele 2 (a<sub>2</sub>)* | *s*<sub>n</sub>*m*<sub>n</sub>*a*<sub>2</sub> |
+
+| Sample | Marker | Allele | Value |
+|:---|:---|:---:|:---:|
+| PTYTII | Cl147 | 1 | |
+| PTYTII | Cl147 | 2 | |
+| PTYTII | Cl233 | 1 | |
+| PTYTII | Cl233 | 2 | |
+| PTYTII | Cl264 | 1 | |
+| PTYTII | Cl264 | 2 | |
+| PTYTII | Cl274 | 1 | 57 |
+| PTYTII | Cl274 | 2 | 57 |
+| ... | ... | ... | ... |
+| PTYTII | Lup23 | 1 | |
+| PTYTII | Lup23 | 2 | |
+| PTYTII | ZFX | 1 | 83 |
+| PTYTII | ZFX | 2 | 83 |
+| PTYTII | ZFY | 1 | 69 |
+| PTYTII | ZFY | 2 | 69 |
+| WTZMBY | Cl147 | 1 | 44 |
+| WTZMBY | Cl147 | 2 | 73 |
+| WTZMBY | Cl233 | 1 | 59 |
+| WTZMBY | Cl233 | 2 | 71 |
+| WTZMBY | Cl264 | 1 | 57 |
+| WTZMBY | Cl264 | 2 | 61 |
+| WTZMBY | Cl274 | 1 | 61 |
+| WTZMBY | Cl274 | 2 | 61 |
+| ... | ... | ... | ... |
+| WTZMBY | Lup23 | 1 | 55 |
+| WTZMBY | Lup23 | 2 | 55 |
+| WTZMBY | ZFX | 1 | 83 |
+| WTZMBY | ZFX | 2 | 83 |
+| WTZMBY | ZFY | 1 | 69 |
+| WTZMBY | ZFY | 2 | 83 |
+| ... | ... | ... | ... |
+| AEGBXJ | Cl264 | 1 | 61_2 |
+| AEGBXJ | Cl264 | 2 | 69 |
+| AEGBXJ | Cl274 | 1 | 57 |
+| AEGBXJ | Cl274 | 2 | 61 |
+| ... | ... | ... | ... |
+| AEGBXJ | ZFY | 1 | 83 |
+| AEGBXJ | ZFY | 2 | 83 |
+
+
+
 
 ## Data validation
 1. Allele reference table data is filtered for the missing allele name, marker or sequence as this data are necessary for the genotype import.
